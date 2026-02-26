@@ -1,0 +1,1323 @@
+{
+  "lectures": [
+    {
+      "id": 0,
+      "title": "Lectura 1: Fundamentos de ética profesional marítima",
+      "file": "lecture_01.html"
+    },
+    {
+      "id": 1,
+      "title": "Lectura 2: Trípode filosófico – Sócrates, Aristóteles, Kant",
+      "file": "lecture_02.html"
+    },
+    {
+      "id": 2,
+      "title": "Lectura 3: Sistema moral, conciencia y decisiones a bordo",
+      "file": "lecture_03.html"
+    }
+  ],
+
+  "flashcards": [
+    {
+      "f": "Derecho Marítimo: definición",
+      "b": "Rama del derecho privado (mercantil) que estudia y regula las relaciones y situaciones que surgen con ocasión de la navegación por mar."
+    },
+    {
+      "f": "Diferencia entre Derecho Marítimo y Derecho del Mar",
+      "b": "El Derecho del Mar es público y regula espacios marítimos entre estados (mar territorial, ZEE). El Derecho Marítimo es privado y regula relaciones comerciales y civiles derivadas de la navegación."
+    },
+    {
+      "f": "Armador (definición legal)",
+      "b": "Persona natural o jurídica que, siendo o no propietaria de la nave, la apareja, pertrecha y expide a su propio nombre, explotándola comercialmente."
+    },
+    {
+      "f": "Diferencia entre Armador y Propietario",
+      "b": "El propietario es el dueño registral del buque. El armador es quien lo explota comercialmente. Pueden ser la misma persona o no (ej. fletamento)."
+    },
+    {
+      "f": "Regla general de responsabilidad del armador",
+      "b": "El armador responde por los daños causados por la nave, incluyendo las culpas del capitán (Art. 1471 C. Co. colombiano)."
+    },
+    {
+      "f": "Culpa náutica: definición",
+      "b": "Error en la navegación, maniobra o gobierno del buque cometido por el capitán, la tripulación o el práctico."
+    },
+    {
+      "f": "Efecto de la culpa náutica sobre la responsabilidad del transportador (Régimen Haya-Visby)",
+      "b": "Exonera al transportador de su responsabilidad por los daños causados a la carga que transporta."
+    },
+    {
+      "f": "Culpa comercial: definición",
+      "b": "Negligencia en el cuidado, estiba, manipulación o conservación de la carga. No exonera al transportador."
+    },
+    {
+      "f": "Deber de navegabilidad (seaworthiness)",
+      "b": "Obligación del armador de poner a disposición un buque en condiciones técnicas, administrativas y de dotación aptas para enfrentar los riesgos normales de la ruta proyectada."
+    },
+    {
+      "f": "Efecto de la falta de navegabilidad sobre la exención por culpa náutica",
+      "b": "La falta de navegabilidad probada anula la exención por culpa náutica, haciendo responsable al armador."
+    },
+    {
+      "f": "Límite de responsabilidad por bulto/paquete (Reglas La Haya-Visby)",
+      "b": "666.67 DEG por bulto o unidad (tradicionalmente US$ 500)."
+    },
+    {
+      "f": "Límite de responsabilidad por kilogramo peso bruto (Reglas La Haya-Visby)",
+      "b": "2 DEG por kilogramo de peso bruto de la mercancía dañada o perdida."
+    },
+    {
+      "f": "DEG (Derecho Especial de Giro): qué es",
+      "b": "Unidad de cuenta del FMI, basada en una cesta de monedas (USD, EUR, CNY, JPY, GBP). Se usa para estandarizar indemnizaciones en convenios internacionales."
+    },
+    {
+      "f": "Convenio CLC (Civil Liability Convention)",
+      "b": "Convenio que regula la responsabilidad civil por daños de contaminación por hidrocarburos transportados como carga. Hace responsable al propietario registral del buque, no al armador."
+    },
+    {
+      "f": "Práctico (piloto): naturaleza jurídica (Ley 658 de 2001, art. 14)",
+      "b": "Asesor del capitán durante la maniobra de practicaje, sin reemplazarlo en el mando del buque."
+    },
+    {
+      "f": "Consecuencia del error del práctico bajo el régimen Haya-Visby",
+      "b": "Se considera culpa náutica, por lo que exonera al transportador frente a la carga."
+    },
+    {
+      "f": "Avería gruesa: definición",
+      "b": "Sacrificio o gasto extraordinario, voluntario y razonable, incurrido para la salvación común de los intereses en una aventura marítima (buque, carga, flete). Todos contribuyen proporcionalmente."
+    },
+    {
+      "f": "Elementos constitutivos de la avería gruesa",
+      "b": "1. Peligro real y común. 2. Acto voluntario y razonable. 3. Sacrificio o gasto extraordinario. 4. Éxito (salvamento de parte de los bienes). 5. Distribución proporcional."
+    },
+    {
+      "f": "Riesgo putativo: definición",
+      "b": "Creencia razonable y justificada de la existencia de un peligro inminente, aunque posteriormente se demuestre que no existía realmente. Puede justificar medidas de avería gruesa."
+    },
+    {
+      "f": "Seguro P&I (Protection and Indemnity): qué cubre",
+      "b": "Responsabilidad civil del armador frente a terceros: daños a la carga, lesiones a tripulantes, daños a muelles, contaminación, etc."
+    },
+    {
+      "f": "Seguro de Casco y Maquinaria (Hull & Machinery): qué cubre",
+      "b": "Daños físicos sufridos por el propio buque (casco, maquinaria, equipos)."
+    },
+    {
+      "f": "LOU (Letter of Undertaking): qué es",
+      "b": "Carta de Garantía emitida por un Club P&I para responder por la responsabilidad del armador ante un tercero, permitiendo el zarpe del buque al evitar su embargo."
+    },
+    {
+      "f": "Garantía procesal (caución) vs. Garantía de póliza (warranty)",
+      "b": "La garantía procesal es un instrumento financiero para asegurar el pago de una eventual condena. La garantía de póliza es una promesa del asegurado (ej. edad y clasificación del buque) cuyo incumplimiento puede anular la cobertura."
+    },
+    {
+      "f": "Reticencia en el seguro marítimo",
+      "b": "Ocultar o mentir sobre una circunstancia relevante al contratar el seguro, viciando la buena fe (uberrimae fidei). Puede dar lugar a la objeción del pago."
+    },
+    {
+      "f": "Concurrencia de culpas: qué es",
+      "b": "Situación en la que el daño es resultado de la interacción de culpas de dos o más sujetos (ej. transportista y cargador). La indemnización se dosifica proporcionalmente."
+    },
+    {
+      "f": "Cláusula Himalaya",
+      "b": "Extiende los beneficios de exoneración y limitación del contrato de transporte a los auxiliares del transportador (capitán, estibadores, subcontratistas)."
+    },
+    {
+      "f": "Diferencia entre avería gruesa y avería simple",
+      "b": "La avería gruesa implica un sacrificio voluntario por el bien común y se distribuye entre todos. La avería simple es un daño particular que recae sobre el propietario o responsable."
+    },
+    {
+      "f": "Offending ship y sister ship",
+      "b": "Offending ship es el buque causante del daño. Sister ship es otro buque del mismo propietario/armador, susceptible de embargo preventivo para asegurar el crédito."
+    },
+    {
+      "f": "Liquidador de averías (average adjuster)",
+      "b": "Profesional independiente y especializado que cuantifica los sacrificios y gastos, determina la masa contributiva y calcula las contribuciones de la avería gruesa."
+    },
+    {
+      "f": "Convenios internacionales en el transporte marítimo: Haya-Visby, Hamburgo y Rotterdam",
+      "b": "Haya-Visby (1924) es pro-armador y mantiene la culpa náutica. Hamburgo (1978) es pro-cargador y la elimina. Rotterdam (2008) intenta un punto medio moderno (aún no en vigor)."
+    }
+  ],
+
+  "quiz": [
+    {
+      "q": "Un buque portacontenedores sufre un blackout durante la maniobra de atraque en el puerto de Barranquilla. Queda sin gobierno pero con impulso residual de la hélice, impactando y dañando el muelle. Los daños al muelle ascienden a US$ 3 millones. ¿Quién responde por estos daños?",
+      "o": [
+        "El capitán, por su culpa náutica.",
+        "El armador, a través de su seguro P&I.",
+        "El cargador, porque el buque transportaba su carga.",
+        "El práctico, porque estaba asesorando la maniobra."
+      ],
+      "c": 1,
+      "e": "Los daños a terceros (el muelle) son responsabilidad del armador, quien responde por los actos de su capitán. Su seguro P&I cubre estos daños. La culpa náutica no exime de responsabilidad frente a terceros, solo frente a la carga propia."
+    },
+    {
+      "q": "Un buque, por un error de navegación del capitán, colisiona con otro buque fondeado, hundiéndolo. El buque hundido transportaba mercancía de propiedad de terceros. ¿Puede el armador del buque causante exonerarse de pagar los daños a la mercancía del buque hundido invocando la culpa náutica de su capitán?",
+      "o": [
+        "Sí, porque la culpa náutica exonera al armador en todos los casos.",
+        "No, porque la exoneración por culpa náutica solo opera en el contrato de transporte con su propia carga, no en relaciones extracontractuales.",
+        "Sí, pero solo si el buque hundido también tenía culpa.",
+        "No, porque el error de navegación nunca exonera."
+      ],
+      "c": 1,
+      "e": "La exoneración por culpa náutica es una excepción contractual (art. 1609 C. Co.). El armador del buque A no tiene contrato con los dueños de la carga del buque B, por lo que responde extracontractualmente por los daños causados."
+    },
+    {
+      "q": "Un exportador envía un contenedor con 500 cajas de café (valor US$ 250,000) desde Cartagena a Hamburgo. El conocimiento de embarque (B/L) describe: '1 contenedor de 40 pies said to contain 500 cajas de café'. Durante el viaje, el contenedor cae al agua por un error de navegación del capitán. ¿Cuál es el límite máximo de responsabilidad del naviero?",
+      "o": [
+        "US$ 500, porque el contenedor es un bulto.",
+        "2 DEG por kilogramo del peso total del contenedor.",
+        "US$ 250,000, porque el B/L detalla 500 cajas.",
+        "US$ 500 x 500 cajas = US$ 250,000."
+      ],
+      "c": 1,
+      "e": "Aunque el B/L menciona '500 cajas', la cláusula 'said to contain' (S.T.C.) indica que el transportador no certifica el contenido. El límite aplicable sería el de 2 DEG/kg del peso bruto del contenedor, o el de 666.67 DEG por 'bulto' (el contenedor como unidad), el que resulte más favorable para el cargador. La opción de US$ 500 x 500 solo aplicaría si el B/L detallara las cajas como bultos individuales sin la cláusula S.T.C."
+    },
+    {
+      "q": "Un buque fletado por tiempo (time charter) tiene un capitán y tripulación proporcionados por el armador. Durante una maniobra, por un error del capitán, se daña la carga del fletador. ¿A quién reclama primero el dueño de la carga?",
+      "o": [
+        "Al capitán, por su error personal.",
+        "Al armador (propietario del buque), por ser su empleado.",
+        "Al fletador, que es su transportador contractual.",
+        "Al club P&I del fletador."
+      ],
+      "c": 2,
+      "e": "El dueño de la carga tiene un contrato de transporte con el fletador (quien emitió el conocimiento de embarque). Por lo tanto, su acción directa es contra el fletador. Luego, el fletador podrá repetir contra el armador por el incumplimiento del contrato de fletamento (culpa de su capitán)."
+    },
+    {
+      "q": "Un buque sufre un incendio a bordo. Para extinguirlo, la tripulación inunda la bodega, dañando parte de la carga con agua. ¿Cómo se clasifica este evento y cómo se distribuye la pérdida?",
+      "o": [
+        "Avería simple. El dueño de la carga dañada asume la pérdida.",
+        "Avería gruesa. Todos los intereses (buque y carga salvada) contribuyen a compensar la pérdida de la carga dañada.",
+        "Culpa náutica. El armador no paga por los daños a la carga.",
+        "Caso fortuito. Nadie paga."
+      ],
+      "c": 1,
+      "e": "El incendio es un peligro común. Inundar la bodega es un acto voluntario y razonable para salvar la expedición. El daño colateral causado por el agua de extinción es un sacrificio de avería gruesa, y todos los intereses salvados contribuyen a indemnizarlo."
+    },
+    {
+      "q": "Un buque encalla por un error de navegación del práctico. Para reflotarlo, se contratan remolcadores por un costo de US$ 200,000. El buque y la carga se salvan. ¿Quién paga inicialmente el costo del salvamento y cómo se distribuye finalmente?",
+      "o": [
+        "Lo paga el armador, y luego puede repetir contra el práctico.",
+        "Lo pagan los dueños de la carga, porque el error fue del práctico.",
+        "Se declara avería gruesa y el costo se distribuye entre todos los intereses salvados (buque y carga) proporcionalmente.",
+        "Lo paga el seguro de casco (H&M) del buque."
+      ],
+      "c": 2,
+      "e": "El gasto de los remolcadores es un gasto extraordinario incurrido para la salvación común. Es un acto de avería gruesa. Independientemente de quién tuvo la culpa inicial (el práctico), el costo se distribuye en avería gruesa entre todos los salvados."
+    },
+    {
+      "q": "Un buque que transporta químicos sufre un derrame de su combustible (fuel oil) durante una colisión. ¿Qué régimen de responsabilidad se aplica para la contaminación causada por el combustible?",
+      "o": [
+        "El CLC, porque es un hidrocarburo.",
+        "El régimen general del armador, con posible limitación por el Convenio de Londres 1976.",
+        "El convenio MARPOL, que regula sanciones administrativas.",
+        "No hay régimen especial; responde el capitán."
+      ],
+      "c": 1,
+      "e": "El CLC (Convenio sobre Responsabilidad Civil por Daños debidos a la Contaminación por Hidrocarburos) aplica específicamente a hidrocarburos *transportados como carga*. El combustible (bunker) del buque no es carga, por lo que no aplica el CLC. La contaminación por combustible se rige por el régimen general de responsabilidad del armador, sujeto a los límites del Convenio de Londres 1976."
+    },
+    {
+      "q": "Un petrolero sufre una avería y derrama toda su carga de crudo. ¿Quién es el responsable legal bajo el Convenio CLC?",
+      "o": [
+        "El armador del buque, por ser quien lo explota.",
+        "El capitán, por ser el responsable de la navegación.",
+        "El propietario registral del buque.",
+        "El fletador del buque."
+      ],
+      "c": 2,
+      "e": "El Convenio CLC establece una excepción a la regla general. La responsabilidad por daños de contaminación por hidrocarburos transportados como carga recae directamente en el **propietario registral** del buque, quien debe tener un seguro obligatorio."
+    },
+    {
+      "q": "Durante el intercambio de información previo al atraque, un práctico le entrega al capitán un plano batimétrico de hace 6 meses. Confiando en esa información, el capitán no activa la ecosonda y el buque vara en un bajo no señalizado en la carta, dañando el fondo. ¿Quién es responsable de la varadura?",
+      "o": [
+        "Solo el práctico, por dar información desactualizada.",
+        "Solo el capitán, por no verificar con la ecosonda.",
+        "Responsabilidad compartida: el práctico por información errónea y el capitán por no verificar.",
+        "La Capitanía de Puerto, por no mantener las cartas actualizadas."
+      ],
+      "c": 2,
+      "e": "El práctico tiene el deber de asesorar con información actualizada (Ley 658/2001). El capitán tiene el deber de verificar la información con los medios a bordo (ecosonda). La omisión de ambos genera responsabilidad compartida."
+    },
+    {
+      "q": "Un armador contrata un seguro de casco y maquinaria para su buque. La póliza incluye una 'warranty' que exige que el buque esté clasificado por una sociedad IACS. El buque pierde temporalmente su clasificación por un problema administrativo, pero el armador no lo reporta. Un mes después, el buque sufre un daño en el casco por un temporal. ¿Puede el asegurador negar el pago?",
+      "o": [
+        "No, porque el daño no tuvo relación con la pérdida de clasificación.",
+        "Sí, porque el incumplimiento de una warranty, aunque no tenga relación causal con el siniestro, vicia la póliza.",
+        "No, si el armador pagó la prima correspondiente.",
+        "Sí, pero solo si el armador actuó con dolo."
+      ],
+      "c": 1,
+      "e": "Las warranties (garantías de póliza) son condiciones esenciales del contrato de seguro. Su incumplimiento, incluso si no tiene relación causal con el siniestro, permite al asegurador declarar la póliza viciada desde el momento del incumplimiento y negar la cobertura."
+    },
+    {
+      "q": "Un importador asegura su mercancía en un contenedor. El buque en el que viaja tiene 32 años, superando el límite de edad de 30 años establecido en la 'garantía de edad y clasificación' de su póliza de seguro de carga. Durante el viaje, un error del capitán (culpa náutica) causa la pérdida total del contenedor. El importador reclama a su seguro. ¿Cuál es la respuesta más probable del asegurador?",
+      "o": [
+        "Paga la indemnización, porque la culpa náutica no afecta la cobertura de carga.",
+        "Rechaza el pago, porque se incumplió la garantía de edad del buque, que es una condición de la póliza de carga.",
+        "Paga y luego reclama al armador por subrogación.",
+        "Paga un 50% por la edad del buque."
+      ],
+      "c": 1,
+      "e": "La 'garantía de edad y clasificación' es una warranty en la póliza de seguro de carga. Si el buque no cumple con la edad máxima estipulada, la cobertura del seguro de carga puede quedar anulada, aunque el siniestro no tenga relación directa con la edad. El importador asume la pérdida."
+    },
+    {
+      "q": "Un particular contrata un seguro de vida el 10 de enero, declarando no tener enfermedades graves. El 15 de enero fallece en un accidente automovilístico. La aseguradora descubre que el 5 de enero le habían diagnosticado un cáncer terminal, hecho que el asegurado conocía y no declaró. ¿Debe pagar la aseguradora?",
+      "o": [
+        "Sí, porque la muerte fue por accidente, no por cáncer.",
+        "No, porque hay reticencia (mala fe) al ocultar el diagnóstico, lo que vicia el contrato desde su origen.",
+        "Sí, porque el diagnóstico de cáncer no fue la causa de la muerte.",
+        "No, porque el riesgo ya había desaparecido (riesgo putativo)."
+      ],
+      "c": 1,
+      "e": "Se trata de un caso de **reticencia**. El tomador del seguro ocultó información relevante (el diagnóstico) al contratar. La jurisprudencia (y el principio de uberrimae fidei) permite a la aseguradora objetar el pago, incluso si el siniestro no está relacionado con lo ocultado, porque la mala fe vicia el contrato."
+    },
+    {
+      "q": "Un armador contrata un seguro para su buque el 1 de marzo. El 2 de marzo, el buque se hunde durante una tormenta. La investigación revela que el buque había sufrido una colisión menor el 28 de febrero, dañando un tanque de lastre, un hecho que el armador desconocía. ¿Procede el pago del seguro?",
+      "o": [
+        "Sí, porque el armador actuó de buena fe y el daño (tormenta) no se relaciona con la colisión previa.",
+        "No, porque el riesgo ya había ocurrido (el buque estaba dañado) al contratar el seguro (riesgo putativo).",
+        "Sí, porque la colisión previa no causó el hundimiento.",
+        "No, porque el armador debía inspeccionar el buque antes de contratar."
+      ],
+      "c": 1,
+      "e": "Este es un caso de **riesgo putativo**. El riesgo asegurado (la integridad del buque) ya estaba comprometido por un hecho pasado (la colisión), aunque el armador lo ignorara de buena fe. El seguro no puede cubrir un riesgo que ya no existe o que ya ha ocurrido. El contrato es inválido."
+    },
+    {
+      "q": "Un buque impacta un muelle. El operador del muelle presenta una reclamación por US$ 10 millones: US$ 4 millones por reparaciones (daño emergente) y US$ 6 millones por lucro cesante, basado en el promedio de ingresos del año anterior. Usted es el abogado del armador. ¿Cuál es la mejor estrategia para controvertir el lucro cesante?",
+      "o": [
+        "Alegar que la culpa fue náutica y el armador no paga nada.",
+        "Solicitar pruebas de que el muelle no pudo mitigar el daño reasignando operaciones a otras áreas durante las reparaciones.",
+        "Aceptar el lucro cesante pero negociar el daño emergente.",
+        "Alegar que el muelle no tiene derecho a lucro cesante."
+      ],
+      "c": 1,
+      "e": "El principio de **mitigación del daño** es clave. El afectado debe tomar medidas razonables para reducir sus pérdidas. Si el puerto pudo reasignar los buques a otro muelle y evitar la pérdida de ingresos, el lucro cesante no se causó y no es procedente."
+    },
+    {
+      "q": "El operador de un muelle dañado presenta una factura de su constructor habitual por US$ 5 millones para reparar el daño. El armador obtiene cotizaciones de tres empresas internacionales de igual prestigio que ofrecen realizar la misma reparación por un promedio de US$ 3 millones. ¿Puede el armador objetar el pago de los US$ 5 millones?",
+      "o": [
+        "No, el dueño del muelle tiene derecho a reparar con su constructor de confianza.",
+        "Sí, puede discutir el *quantum* del daño emergente demostrando que existe un precio de mercado inferior para una reparación equivalente.",
+        "No, porque la factura presentada es una prueba del daño.",
+        "Sí, pero solo si demuestra que el constructor del muelle es incompetente."
+      ],
+      "c": 1,
+      "e": "El daño emergente se cuantifica por el costo de la reparación. Ese costo debe ser razonable y ajustarse a precios de mercado. El armador puede controvertir la cuantía presentando cotizaciones alternativas que demuestren que el cobro del muelle está por encima de lo que el mercado cobraría por una reparación técnicamente equivalente."
+    },
+    {
+      "q": "Un capitán, ante una falla en el indicador de ángulo de timón durante un blackout, ordena 'todo a estribor' al timonel. El timonel ejecuta la orden, pero no hay manera de saber si el timón realmente obedeció. El buque gira bruscamente a estribor y colisiona. ¿Qué aspecto de la investigación es crucial para determinar la causa?",
+      "o": [
+        "La velocidad del buque antes del blackout.",
+        "La verificación física del servomotor y la posición de la pala del timón, o la revisión de los registros del VDR.",
+        "La declaración del práctico sobre la corriente.",
+        "El contrato de mantenimiento de los generadores."
+      ],
+      "c": 1,
+      "e": "Ante la falta de indicadores electrónicos, el procedimiento a bordo (según las buenas prácticas de navegación) requiere una verificación física. Los registros del VDR (Voyage Data Recorder) también podrían mostrar si hubo presión en el sistema de gobierno. La falla en la verificación puede constituir culpa náutica."
+    },
+    {
+      "q": "Un buque declara avería gruesa tras un encallamiento. El liquidador solicita a todos los consignatarios de la carga una garantía para retirar su mercancía. Un consignatario, cuya empresa tiene una excelente calificación crediticia (AAA), no tiene seguro de carga. ¿Qué tipo de documento firmará probablemente para garantizar su contribución?",
+      "o": [
+        "Una Carta de Garantía (LOU).",
+        "Un Average Bond (Bono de Avería), posiblemente avalado por su banco.",
+        "Una póliza de seguro P&I.",
+        "Un pagaré a la orden del liquidador."
+      ],
+      "c": 1,
+      "e": "El Average Bond es el documento que firma el dueño de la carga comprometiéndose a pagar su contribución. Si tiene una sólida calificación crediticia, puede que su sola firma sea suficiente. Si no, deberá estar respaldado por un aval bancario."
+    },
+    {
+      "q": "Un buque declara avería gruesa. El liquidador contacta a un consignatario que tiene un seguro de carga con una aseguradora de primera línea (calificación AAA). ¿Qué documento emitirá la aseguradora del consignatario para garantizar la contribución de su asegurado?",
+      "o": [
+        "Un Average Bond.",
+        "Una Average Guarantee (Garantía de Avería).",
+        "Una LOU (Carta de Garantía).",
+        "Un certificado de seguro."
+      ],
+      "c": 1,
+      "e": "La **Average Guarantee** es el documento que suscribe la aseguradora de la carga, garantizando al liquidador el pago de la contribución de su asegurado. El liquidador acepta esta garantía en lugar del pago inmediato."
+    },
+    {
+      "q": "En una audiencia de investigación por un siniestro, el capitán del buque declara: 'A partir del momento en que subió el práctico a bordo, yo le entregué el mando'. ¿Cuál es el problema con esta declaración?",
+      "o": [
+        "Es correcta, el práctico tiene el mando en puerto.",
+        "Es incorrecta y puede agravar la responsabilidad del capitán, porque contradice la ley (el práctico es asesor y el capitán conserva el mando).",
+        "Es irrelevante para la investigación.",
+        "Es correcta si así lo acordaron en el puente."
+      ],
+      "c": 1,
+      "e": "La Ley 658 de 2001, artículo 14, establece claramente que el práctico es un asesor y no releva al capitán del mando. Declarar que se 'entregó el mando' implica un abandono de funciones por parte del capitán, lo que puede aumentar su responsabilidad en el siniestro."
+    },
+    {
+      "q": "Un buque, por un error de maniobra, impacta un muelle, causando daños. El club P&I del buque emite una LOU (Carta de Garantía) por US$ 5 millones ante la Capitanía de Puerto. Seis meses después, un tribunal determina que el armador debe pagar una indemnización de US$ 4 millones al puerto. ¿Qué ocurre con la LOU?",
+      "o": [
+        "El puerto ejecuta la LOU y cobra los US$ 4 millones del club P&I.",
+        "El armador debe pagar los US$ 4 millones y la LOU se cancela.",
+        "La LOU se devuelve al club P&I sin ejecutar.",
+        "El puerto cobra los US$ 5 millones de la LOU y devuelve US$ 1 millón al armador."
+      ],
+      "c": 0,
+      "e": "La LOU es una garantía de pago. Una vez que existe una decisión firme que condena al armador a pagar, el beneficiario (el puerto) puede ejecutar la garantía y cobrar la suma adeudada (hasta el límite de la LOU) directamente del club P&I que la emitió."
+    },
+    {
+      "q": "Un oficial de navegación recomienda al capitán desviar la ruta ante un reporte de mal tiempo. El capitán decide continuar. El buque enfrenta el temporal y la carga sufre daños por golpes. Bajo el régimen de Haya-Visby, ¿responde el armador?",
+      "o": [
+        "Sí, porque el capitán no siguió una recomendación de su oficial.",
+        "No, porque la decisión de mantener la ruta es un acto de navegación (culpa náutica) que exonera al armador.",
+        "Sí, porque el mal tiempo no es una causa de exoneración.",
+        "No, porque fue un caso fortuito."
+      ],
+      "c": 1,
+      "e": "La decisión del capitán de mantener o cambiar la ruta es un acto de navegación. Si esa decisión es errónea y causa daños a la carga, constituye culpa náutica y, bajo el régimen de Haya-Visby, exonera al armador de responsabilidad frente a la carga."
+    },
+    {
+      "q": "Un buque sufre un daño en su sistema de refrigeración (avería) durante la travesía. Como consecuencia, la carga perecedera que transporta se daña. El armador alega que fue un 'peligro del mar' (caso fortuito). La investigación revela que el sistema de refrigeración tenía una falla crónica reportada y no reparada antes de zarpar. ¿Responde el armador?",
+      "o": [
+        "No, porque el peligro del mar exonera.",
+        "Sí, porque la falta de navegabilidad (mantenimiento) anula la exoneración.",
+        "Sí, porque la carga perecedera siempre es responsabilidad del armador.",
+        "No, porque la avería en el sistema es un riesgo asumido por el cargador."
+      ],
+      "c": 1,
+      "e": "El deber de **navegabilidad** (seaworthiness) es previo y esencial. Si el armador zarpa con una falla conocida, incumple este deber. Ese incumplimiento 'rompe' la posibilidad de exonerarse, aunque el daño se manifieste durante la navegación. El armador responde."
+    },
+    {
+      "q": "Un cargador demanda al armador por daños a su mercancía. El armador se exime alegando culpa náutica. El cargador presenta pruebas de que el buque zarpó con un generador auxiliar en mal estado, lo que contribuyó al blackout que causó el error de navegación. ¿Cuál es el resultado más probable?",
+      "o": [
+        "El armador se exonera porque la culpa náutica es la causa inmediata.",
+        "El armador responde porque la falta de navegabilidad (el generador) es una causa eficiente concurrente que anula la exención.",
+        "El cargador pierde porque la culpa náutica es exclusiva.",
+        "Ambos comparten la responsabilidad 50/50."
+      ],
+      "c": 1,
+      "e": "La falta de navegabilidad previa (el generador) es una culpa del armador. Aunque el daño inmediato lo cause un error de navegación (culpa náutica), la causa raíz es la falta de diligencia del armador. Por lo tanto, responde por los daños a la carga."
+    },
+    {
+      "q": "Un cargador envía mercancía en un buque. La mercancía se daña durante la navegación. Un peritaje determina que el daño fue causado por una combinación de: (a) mala estiba (culpa comercial del transportador) y (b) embalaje insuficiente por parte del cargador. ¿Cómo se resolverá la reclamación?",
+      "o": [
+        "El transportador paga el 100% del daño.",
+        "El cargador asume el 100% del daño.",
+        "El juez o árbitro dosificará la indemnización, reduciéndola en el porcentaje de culpa atribuible al cargador por el mal embalaje.",
+        "El transportador paga el 50% y el cargador asume el 50%."
+      ],
+      "c": 2,
+      "e": "Estamos ante un caso de **concurrencia de culpas**. El daño tiene múltiples causas. El juez debe determinar la contribución de cada parte al daño total y **dosificar** la indemnización. El transportador pagará el porcentaje del daño correspondiente a su culpa comercial."
+    },
+    {
+      "q": "Un buque sufre un incendio en una bodega que transporta algodón. La tripulación, siguiendo los procedimientos, activa el sistema de CO2 y también usa agua para enfriar las paredes de la bodega contigua, dañando la carga de esta con el agua. ¿Cómo se trata el daño por agua en la bodega contigua?",
+      "o": [
+        "Avería simple, porque el agua no apagó el incendio directamente.",
+        "Avería gruesa, porque fue una medida razonable tomada para evitar la propagación del incendio (peligro común).",
+        "Culpa náutica del capitán por no usar solo CO2.",
+        "No hay derecho a indemnización, fue un daño colateral inevitable."
+      ],
+      "c": 1,
+      "e": "El enfriamiento de las paredes para evitar la propagación del incendio es una medida razonable y deliberada para la salvación común del buque y el resto de la carga. Aunque el daño por agua sea en otra bodega, es una consecuencia de ese acto y califica como avería gruesa."
+    },
+    {
+      "q": "Un buque tanque varía en una zona de bajos fondos no cartografiada. El capitán, creyendo que el buque se va a partir (lo cual era una apreciación errónea pero razonable dadas las circunstancias de estrés y sonidos), ordena echar parte de la carga al mar para aligerarlo. Horas después, se descubre que el casco no estaba en riesgo de ruptura. ¿Se considera esto un acto de avería gruesa?",
+      "o": [
+        "No, porque no había un peligro real.",
+        "Sí, porque se actuó bajo un riesgo putativo (creencia razonable de un peligro inminente).",
+        "No, porque echar la carga al mar contamina.",
+        "Sí, pero solo si el buque realmente se hubiera partido."
+      ],
+      "c": 1,
+      "e": "La figura del **riesgo putativo** aplica en avería gruesa. Si el capitán, con la información disponible y de forma razonable, cree que existe un peligro común inminente, las medidas que tome, aunque el peligro no fuera real, pueden calificar como actos de avería gruesa."
+    },
+    {
+      "q": "Un armador tiene un buque de su propiedad (el 'ANDES') y otro buque de su propiedad (el 'PACÍFICO'). El 'ANDES' colisiona con un muelle, causando daños por US$ 2 millones. El armador se niega a pagar. ¿Puede el dueño del muelle embargar al 'PACÍFICO' para asegurar su crédito?",
+      "o": [
+        "No, porque el 'PACÍFICO' no fue el buque causante del daño (offending ship).",
+        "Sí, porque el 'PACÍFICO' es un buque hermano (sister ship) del mismo propietario, y puede ser embargado preventivamente.",
+        "No, porque el embargo solo procede contra el buque causante.",
+        "Sí, pero solo si el 'PACÍFICO' estaba en el mismo puerto."
+      ],
+      "c": 1,
+      "e": "El principio de la **sister ship** permite el embargo preventivo de cualquier buque perteneciente al mismo propietario o armador que el buque causante del daño (offending ship), para garantizar el crédito marítimo."
+    },
+    {
+      "q": "En el caso anterior, si el 'ANDES' (el buque causante) vale US$ 5 millones y el 'PACÍFICO' (el buque hermano) vale US$ 10 millones, ¿puede el dueño del muelle, tras embargar el 'PACÍFICO', cobrar su crédito de US$ 2 millones?",
+      "o": [
+        "Sí, y puede cobrar hasta los US$ 10 millones si el daño hubiera sido mayor.",
+        "Sí, pero el límite de la responsabilidad del armador sigue siendo el valor del buque causante ('ANDES'), no el del embargado.",
+        "No, porque el embargo del 'PACÍFICO' es ilegal.",
+        "Sí, y el límite de responsabilidad es el valor del buque embargado."
+      ],
+      "c": 1,
+      "e": "El embargo de la sister ship es una medida cautelar para asegurar el crédito. No aumenta el límite de responsabilidad del armador, que se sigue calculando en función del buque causante (offending ship)."
+    },
+    {
+      "q": "Un exportador envía un contenedor con 1000 cajas de zapatos (valor US$ 200,000). El conocimiento de embarque describe: '1 contenedor de 20 pies'. Durante el viaje, el contenedor se pierde por un error de navegación del capitán. ¿Cuánto recibirá el exportador del naviero?",
+      "o": [
+        "US$ 200,000, porque es el valor de la mercancía.",
+        "US$ 500 x 1000 cajas = US$ 500,000.",
+        "US$ 500 (por el contenedor como bulto) o 2 DEG/kg (si es superior), lo que resulte más favorable.",
+        "Nada, porque fue culpa náutica y el naviero no paga."
+      ],
+      "c": 2,
+      "e": "El B/L describe '1 contenedor', por lo que el límite por bulto es de 666.67 DEG (≈ US$ 500) por ese contenedor. El exportador puede elegir entre ese límite o el de 2 DEG/kg si el peso del contenedor hace que este último sea superior. Nunca recibirá el valor real de la mercancía del naviero, ya que la culpa náutica exonera al transportador de pagar más allá de los límites. (Nótese: la culpa náutica exime de pagar, pero si el naviero paga voluntariamente o por acuerdo, lo hace dentro de estos límites)."
+    },
+    {
+      "q": "Un fletador por tiempo da instrucciones comerciales al capitán de hacer una escala no prevista inicialmente, para recoger más carga. Durante esa maniobra de atraque en el puerto extra, el capitán comete un error y daña un muelle. ¿Quién responde por los daños al muelle?",
+      "o": [
+        "Solo el capitán.",
+        "El armador responde (vía P&I), pero puede repetir contra el fletador si la instrucción fue negligente o insegura.",
+        "El fletador responde directamente, porque la maniobra se hizo por su orden.",
+        "El práctico, por no haber evitado el error."
+      ],
+      "c": 1,
+      "e": "El armador sigue siendo el empleador del capitán y responsable por sus actos ante terceros. Pagará los daños al muelle. Sin embargo, si la instrucción del fletador de hacer esa escala fue la causa remota del accidente, el armador podrá reclamar al fletador en el marco del contrato de fletamento."
+    },
+    {
+      "q": "Un buque, bajo el mando de un práctico (que actúa de facto como si tuviera el mando), colisiona con otro. La investigación demuestra que el error fue exclusivo del práctico. ¿Puede el armador eximirse de responsabilidad frente al dueño del otro buque?",
+      "o": [
+        "Sí, porque el error fue del práctico, no de su capitán.",
+        "No, porque el armador responde por los daños causados por su buque, independientemente de quién estuviera al mando de facto. Luego podrá repetir contra el práctico y su empresa.",
+        "Sí, si el práctico era obligatorio.",
+        "No, porque la ley le da el mando al capitán, y si no lo ejerció, es su culpa."
+      ],
+      "c": 1,
+      "e": "La responsabilidad frente al tercero (el otro buque) es del armador del buque causante. La ley no reconoce la transferencia de mando al práctico. El armador responde y luego ejercerá su acción de repetición (recourse) contra el práctico y su empresa de practicaje por los daños."
+    },
+    {
+      "q": "Un armador, para no perder una tasa de flete, ordena al capitán zarpar a pesar de que el departamento de máquinas reporta una anomalía en el sistema de gobierno. Durante la navegación, el sistema falla y el buque colisiona con otro, dañando también su propia carga. ¿Responde el armador por los daños a la carga?",
+      "o": [
+        "No, porque la colisión fue un error de navegación (culpa náutica).",
+        "Sí, porque la falta de navegabilidad (orden de zarpar con falla) es una culpa del armador que anula la exención.",
+        "No, porque el capitán debió negarse a zarpar.",
+        "Sí, pero solo por los daños al otro buque, no por su propia carga."
+      ],
+      "c": 1,
+      "e": "La orden del armador de zarpar con una falla conocida constituye una falta de navegabilidad. Esta culpa del armador es previa y más grave. Por lo tanto, el armador responde por todos los daños derivados de ese viaje, incluyendo los daños a su propia carga (no puede eximirse por culpa náutica)."
+    },
+    {
+      "q": "Un buque fletado a casco desnudo (bareboat charter) es operado por el fletador, quien nombra a su propio capitán y tripulación. Por un error de este capitán, el buque colisiona con un muelle. ¿Quién responde por los daños al muelle?",
+      "o": [
+        "El armador (propietario registral), porque es el dueño del buque.",
+        "El fletador, porque en el bareboat charter asume todos los riesgos y responsabilidades de la operación, incluyendo los actos de su capitán.",
+        "El capitán, personalmente.",
+        "El armador y el fletador, solidariamente."
+      ],
+      "c": 1,
+      "e": "En el fletamento a casco desnudo (bareboat), el fletador se convierte en el armador operacional. Es quien explota el buque y responde por los daños que cause, incluyendo los actos de su capitán y tripulación."
+    },
+    {
+      "q": "Un cargador contrata el transporte de su mercancía. El conocimiento de embarque incorpora las Reglas de La Haya-Visby. Durante el viaje, un incendio de origen desconocido (no atribuible al buque) destruye toda la carga. El cargador reclama al naviero. ¿Cuál es la causa de exoneración que probablemente invocará el naviero?",
+      "o": [
+        "Culpa náutica.",
+        "Incendio (causal de exoneración en las Reglas de La Haya-Visby).",
+        "Peligro del mar.",
+        "Caso fortuito."
+      ],
+      "c": 1,
+      "e": "Las Reglas de La Haya-Visby (art. 4, regla 2) listan el 'incendio' como una causal específica de exoneración para el transportador, a menos que sea causado por su propia culpa o dolo."
+    },
+    {
+      "q": "Un buque, bajo la presión de su armador por cumplir el itinerario, navega a máxima velocidad en una zona de niebla espesa. Debido a la velocidad inadecuada, no puede evitar una colisión con otro buque. ¿Puede el armador eximirse de la responsabilidad por los daños al otro buque alegando que fue un error del capitán?",
+      "o": [
+        "Sí, porque la decisión de la velocidad fue del capitán.",
+        "No, porque la presión del armador para mantener la velocidad puede constituir una interferencia en la seguridad de la navegación, haciendo al armador concurrentemente responsable.",
+        "Sí, si el capitán aceptó la velocidad.",
+        "No, porque navegar en niebla es siempre culpa del capitán."
+      ],
+      "c": 1,
+      "e": "Si se prueba que el armador ejerció presión para mantener la velocidad a pesar de las condiciones de niebla, el armador puede ser considerado responsable por su interferencia en las decisiones de seguridad del capitán. Su 'culpa comercial' (priorizar la tasa sobre la seguridad) contribuye al siniestro."
+    },
+    {
+      "q": "Un capitán nota que su buque se está desviando hacia aguas someras por un fallo en el piloto automático. Ordena 'timón a babor' pero el timón no responde. El buque vara. La investigación revela que las bombas del servogobierno tenían una falla no reportada en el plan de mantenimiento. ¿Quién es el principal responsable de la varadura?",
+      "o": [
+        "El capitán, por no haber verificado el sistema antes de entrar a aguas someras.",
+        "El armador, por la falta de mantenimiento (falta de navegabilidad) que causó la falla del timón.",
+        "El fabricante del servogobierno.",
+        "El oficial de guardia, por no vigilar."
+      ],
+      "c": 1,
+      "e": "La causa eficiente de la varadura fue la falla del timón, que a su vez fue causada por una falta de mantenimiento. Esta falta de mantenimiento es una falla de navegabilidad imputable al armador. La acción del capitán al dar la orden fue correcta, pero el buque no respondió por una falla previa del armador."
+    },
+    {
+      "q": "Un buque que transporta un contenedor con productos electrónicos de alto valor (declarados en el B/L como '1 contenedor electrónicos') sufre un incendio en el puerto de escala, antes de zarpar, que destruye el contenedor. El incendio fue causado por soldadura negligente de unos trabajadores del puerto. ¿Quién responde por la pérdida del contenedor?",
+      "o": [
+        "El naviero, porque la mercancía estaba bajo su custodia.",
+        "La terminal portuaria (operador del puerto), por la negligencia de sus trabajadores.",
+        "El cargador, por no tener seguro.",
+        "Nadie, fue un caso fortuito."
+      ],
+      "c": 1,
+      "e": "La responsabilidad del naviero (transportador marítimo) comienza cuando la carga es cargada a bordo. En puerto, antes del zarpe, la carga puede estar bajo la custodia del operador portuario o de la terminal, quien responde por los daños causados por sus dependientes. La acción del cargador sería contra la terminal."
+    },
+    {
+      "q": "Un buque tanque, después de descargar su crudo, limpia sus tanques en alta mar y descarga los residuos (slops) al mar, violando el MARPOL. ¿Quién es responsable penal y administrativamente por esta descarga?",
+      "o": [
+        "Solo el capitán, por ser la máxima autoridad a bordo.",
+        "Solo el oficial encargado de la operación.",
+        "El armador y el capitán pueden ser responsables solidariamente. El armador, además, puede ser sujeto de sanciones administrativas y su P&I puede cubrir las multas.",
+        "Nadie, si fue un error."
+      ],
+      "c": 2,
+      "e": "La contaminación intencional es un delito. La responsabilidad recae en quienes ejecutaron la acción (tripulación) y en quienes son responsables de las operaciones del buque (el armador). El P&I Club puede cubrir ciertas multas administrativas, pero no las penales, y puede haber exclusiones por actos intencionales."
+    },
+    {
+      "q": "Un cargador demanda al naviero por daños a la carga. El naviero alega culpa náutica. Durante el juicio, el cargador descubre que el capitán, al momento del siniestro, tenía una licencia vencida. ¿Cómo afecta este hecho a la defensa del naviero?",
+      "o": [
+        "No la afecta, porque la licencia del capitán no influye en sus habilidades.",
+        "La debilita gravemente, porque puede demostrar una falta de navegabilidad en cuanto a la dotación (crew seaworthiness), ya que el capitán no estaba legalmente habilitado.",
+        "La fortalece, porque demuestra que el capitán era inexperto.",
+        "Es irrelevante si el capitán tenía experiencia."
+      ],
+      "c": 1,
+      "e": "La navegabilidad incluye que la dotación sea competente y esté legalmente habilitada. Tener un capitán con licencia vencida es una falta de navegabilidad. Esto puede anular la exención por culpa náutica, ya que el armador no cumplió con su deber de proveer una dotación adecuada."
+    },
+    {
+      "q": "Un armador colombiano demanda a un armador panameño por daños en una colisión. La colisión ocurrió en aguas territoriales colombianas, frente a Cartagena. ¿Qué ley se aplica al fondo del asunto?",
+      "o": [
+        "La ley panameña, por ser la bandera del buque demandado.",
+        "La ley colombiana, por ser el lugar donde ocurrió el hecho (lex loci delicti commissi).",
+        "La ley del país del demandante (Colombia).",
+        "Un convenio internacional sobre abordajes."
+      ],
+      "c": 1,
+      "e": "En materia de responsabilidad extracontractual (como una colisión), la ley aplicable es generalmente la del lugar donde ocurrió el daño (lex loci delicti). Al ocurrir en aguas colombianas, se aplica la ley colombiana."
+    },
+    {
+      "q": "Un agente marítimo, sin facultades para ello, acepta en nombre del naviero una reclamación millonaria por daños. El naviero se entera después y no ha ratificado esa aceptación. ¿Es vinculante la aceptación del agente?",
+      "o": [
+        "Sí, porque el agente representa al naviero en puerto.",
+        "No, porque el agente se extralimitó en sus funciones. El naviero no está obligado por actos de un agente sin poder suficiente, a menos que haya creado una apariencia de facultades.",
+        "Sí, si el reclamante actuó de buena fe.",
+        "No, pero el naviero debe pagar igual."
+      ],
+      "c": 1,
+      "e": "Los agentes marítimos tienen facultades limitadas (generalmente administrativas y de gestión). No tienen poder para aceptar reclamaciones o transigir litigios sin autorización expresa. El naviero no está vinculado por la aceptación del agente."
+    },
+    {
+      "q": "Un práctico, al subir a bordo, nota que el buque tiene un calado muy cerca del fondo del canal. Advierte al capitán del riesgo, pero el capitán, confiado, decide continuar. El buque vara. ¿Quién es responsable?",
+      "o": [
+        "Solo el práctico, por no haber insistido más o negarse a pilotar.",
+        "Solo el capitán, porque el práctico advirtió y él tomó la decisión final.",
+        "Responsabilidad compartida, pero la mayor parte recae en el capitán, que ignoró la advertencia del experto local.",
+        "El armador, por no tener un práctico más autoritario."
+      ],
+      "c": 2,
+      "e": "El capitán tiene el mando y la decisión final. Si el práctico cumplió con su deber de asesorar y advertir, la responsabilidad principal recae en el capitán por haber desoído la advertencia de un experto local sobre un peligro conocido."
+    },
+    {
+      "q": "Un práctico, sin informar al capitán, ordena directamente a los remolcadores (en español) una maniobra que resulta en una colisión. El capitán no entendía las comunicaciones. ¿Quién es responsable de la colisión?",
+      "o": [
+        "Solo el práctico, por haber actuado por fuera de su rol de asesor y haber tomado el control de facto de la maniobra sin informar al capitán.",
+        "Solo el capitán, porque debía entender lo que pasaba.",
+        "El capitán y el práctico son responsables solidariamente.",
+        "Los remolcadores, por obedecer al práctico."
+      ],
+      "c": 0,
+      "e": "Si el práctico actúa como si tuviera el mando y da órdenes directas sin informar al capitán, se extralimita en sus funciones. Su negligencia es la causa directa del accidente. El capitán no pudo ejercer su mando porque no tenía la información. La responsabilidad principal es del práctico y su empresa."
+    },
+    {
+      "q": "Un buque fondea en una zona prohibida cerca de un oleoducto submarino. El ancla daña el oleoducto, causando un derrame. La carta náutica indicaba claramente la zona de exclusión. ¿Quién es responsable?",
+      "o": [
+        "El capitán, por no consultar la carta.",
+        "El armador, por la culpa náutica de su capitán.",
+        "El práctico, si no advirtió la zona prohibida.",
+        "La autoridad del puerto, por no señalizar mejor."
+      ],
+      "c": 1,
+      "e": "La decisión de fondear en un lugar inapropiado es un acto de navegación (culpa náutica). El armador responde por los daños causados a terceros (el oleoducto) a través de su seguro P&I."
+    },
+    {
+      "q": "Un fletador por tiempo (time charter) da instrucciones al capitán de navegar a una velocidad económicamente óptima (slow steaming) para ahorrar combustible. Debido a la baja velocidad, el buque es asaltado por piratas en una zona de alto riesgo, que no habría transitado de noche a mayor velocidad. La carga es robada. ¿Quién responde?",
+      "o": [
+        "El armador, por no proteger la carga.",
+        "El fletador, porque su instrucción de velocidad aumentó el riesgo de piratería, un riesgo que él asumió comercialmente.",
+        "Los piratas, pero son inubicables.",
+        "El capitán, por aceptar la instrucción sin protestar."
+      ],
+      "c": 1,
+      "e": "La piratería es una causa de exoneración para el transportador (armador) bajo las Reglas de La Haya-Visby. El fletador, al dar instrucciones comerciales (la velocidad), asume el riesgo de las consecuencias de esas instrucciones. La pérdida de la carga recae sobre el fletador o su seguro."
+    },
+    {
+      "q": "Un buque sufre una explosión en la sala de máquinas que deja el buque sin gobierno. Horas después, a la deriva, colisiona con una plataforma offshore. La investigación determina que la explosión fue causada por un mantenimiento defectuoso de los inyectores (fallo del armador). ¿Responde el armador por los daños a la plataforma?",
+      "o": [
+        "No, porque la colisión fue un evento posterior a la falla inicial.",
+        "Sí, porque la causa raíz de la colisión fue la falta de navegabilidad (mantenimiento), que es responsabilidad del armador.",
+        "Sí, pero puede limitar su responsabilidad por el tonelaje del buque.",
+        "No, si la plataforma no estaba señalizada."
+      ],
+      "c": 1,
+      "e": "La falta de navegabilidad (el mantenimiento defectuoso) es la causa eficiente de la cadena de eventos que llevaron a la colisión. El armador responde por los daños a la plataforma (tercero), aunque puede invocar la limitación de responsabilidad por el tonelaje de su buque."
+    },
+    {
+      "q": "Un cargador contrata el transporte de su mercancía. El conocimiento de embarque establece que el transporte se regirá por las Reglas de La Haya. El barco es de bandera liberiana y el viaje es de Brasil a Colombia. ¿Qué ley se aplica al contrato de transporte?",
+      "o": [
+        "La ley de Liberia, por la bandera.",
+        "La ley brasileña, por el puerto de carga.",
+        "La ley colombiana, por el puerto de descarga.",
+        "Las Reglas de La Haya, que han sido incorporadas al contrato, y serán interpretadas según la ley del país donde se ventile el litigio (probablemente Colombia, por ser el lugar de destino y donde ocurrió el siniestro)."
+      ],
+      "c": 3,
+      "e": "Los conocimientos de embarque suelen incorporar las Reglas de La Haya o Haya-Visby mediante una cláusula paramétrica. El derecho aplicable al contrato se determinará por las normas de conflicto del tribunal que conozca el caso, que probablemente será el del lugar del siniestro o destino (Colombia)."
+    },
+    {
+      "q": "Un oficial de máquinas reporta al capitán que una bomba de lastre tiene una fuga. El capitán, por órdenes del armador de no demorar el viaje, decide no reparar y zarpar. En alta mar, la fuga empeora, el buque escora y se pierde parte de la carga. ¿Quién es responsable ante el dueño de la carga perdida?",
+      "o": [
+        "El capitán, por no insistir en la reparación.",
+        "El oficial de máquinas, por no repararla él mismo.",
+        "El armador, por su orden de zarpar con una falla conocida, incumpliendo el deber de navegabilidad.",
+        "El capitán y el armador, solidariamente."
+      ],
+      "c": 2,
+      "e": "La decisión de zarpar con una falla conocida (la bomba de lastre) es una falta de navegabilidad. Esta falta es imputable al armador, que dio la orden. El armador es el responsable final ante el dueño de la carga por los daños causados."
+    },
+    {
+      "q": "Un buque que transporta ganado en pie sufre un temporal. Varias reses mueren por el estrés y los golpes. El capitán ordena lanzar los cadáveres al mar para evitar enfermedades y que el resto de la carga (ganado vivo) no se vea afectada. ¿Se puede declarar esto como avería gruesa?",
+      "o": [
+        "No, es una pérdida ordinaria en el transporte de ganado.",
+        "Sí, si se prueba que el lanzamiento fue un acto voluntario y razonable para salvaguardar el resto de la aventura marítima (el ganado vivo) de un peligro inminente (epidemia).",
+        "No, porque lanzar cadáveres es obligatorio por el MARPOL.",
+        "Sí, pero solo si el capitán consulta con el veterinario a bordo."
+      ],
+      "c": 1,
+      "e": "Si el peligro de una epidemia entre el ganado vivo es real e inminente, el lanzamiento de los cadáveres puede ser un acto de avería gruesa, ya que es un sacrificio de una parte de la 'carga' para la salvación del resto de la aventura. Se debe probar la intencionalidad, razonabilidad y el peligro común."
+    },
+    {
+      "q": "Un buque nodriza (bunkering vessel) está suministrando combustible a un buque tanque en el puerto. Por un error de comunicación entre las tripulaciones, se derrama combustible al mar. ¿Quién es responsable por la contaminación?",
+      "o": [
+        "Solo el buque nodriza.",
+        "Solo el buque tanque.",
+        "Puede haber responsabilidad compartida entre ambos armadores, dependiendo de la causa del error.",
+        "La capitanía de puerto, por no supervisar."
+      ],
+      "c": 2,
+      "e": "La responsabilidad por un derrame durante una operación de trasvase se determina por la culpa de cada parte. Si el error fue de la tripulación del nodriza, su armador responde. Si fue del tanque, el suyo. Si fue un error combinado, la responsabilidad será compartida."
+    },
+    {
+      "q": "Un contenedor con mercancía peligrosa (clasificada como tal) es embarcado sin la debida declaración ni marcado. Durante el viaje, la mercancía reacciona, causando un incendio que daña otros contenedores. ¿Quién responde por los daños a los otros contenedores?",
+      "o": [
+        "El naviero, por no inspeccionar el contenedor.",
+        "El cargador del contenedor peligroso, por su negligencia al no declarar la peligrosidad.",
+        "El capitán, por no controlar la carga.",
+        "Nadie, es un riesgo del mar."
+      ],
+      "c": 1,
+      "e": "El cargador tiene la obligación de informar sobre la naturaleza peligrosa de la mercancía. Su incumplimiento lo hace responsable de todos los daños y perjuicios derivados de ello, incluyendo los daños a otras cargas y al buque."
+    },
+    {
+      "q": "Un cargador declara correctamente su mercancía como peligrosa. El capitán la acepta y la estiba. Durante el viaje, a pesar de la estiba correcta, la mercancía se descompone y explota por causas inherentes (vida útil limitada), dañando el buque. ¿Quién responde por los daños al buque?",
+      "o": [
+        "El cargador, por no avisar de la fecha de caducidad.",
+        "El capitán, por aceptar la carga.",
+        "El naviero asume el daño, ya que el cargador cumplió con su deber de informar y el vicio era inherente a la mercancía.",
+        "El fabricante de la mercancía."
+      ],
+      "c": 2,
+      "e": "Si el cargador cumplió con su deber de informar y la estiba fue correcta, los daños causados por el vicio propio de la mercancía (inherente a ella) no son responsabilidad del cargador. El naviero asume el riesgo, y su seguro de casco (H&M) debería cubrir los daños al buque."
+    },
+    {
+      "q": "Un buque, en una maniobra de atraque, golpea un muelle. La autoridad portuaria inmoviliza el buque y exige una garantía de US$ 10 millones para permitir su salida. El armador considera que el daño real es de solo US$ 2 millones. ¿Qué puede hacer?",
+      "o": [
+        "Pagar los US$ 2 millones y exigir la liberación.",
+        "No pagar nada y esperar un juicio.",
+        "Presentar un recurso de reposición contra la decisión de la Capitanía, argumentando que la garantía es excesiva y debe ajustarse a una estimación razonable de los daños.",
+        "Aceptar y luego demandar al puerto por el exceso."
+      ],
+      "c": 2,
+      "e": "La fijación de la garantía por la Capitanía de Puerto es un acto administrativo. El armador puede interponer los recursos legales (como reposición) para controvertir el monto, presentando sus propias estimaciones de daños y argumentando que la cifra fijada es desproporcionada."
+    },
+    {
+      "q": "Un miembro de la tripulación resulta herido durante una maniobra. La investigación revela que la causa fue la falta de mantenimiento de un equipo (una puerta estanca que se cerró accidentalmente). ¿Qué seguro del armador cubre las lesiones del tripulante?",
+      "o": [
+        "El seguro de casco (H&M).",
+        "El seguro P&I, que cubre las lesiones de la tripulación.",
+        "El seguro de carga.",
+        "El seguro de responsabilidad civil del capitán."
+      ],
+      "c": 1,
+      "e": "La cobertura de lesiones a la tripulación (enfermedad, accidente, muerte) es una de las coberturas clásicas y más importantes de los Clubes de Protección e Indemnización (P&I)."
+    },
+    {
+      "q": "Un buque, después de una colisión, tiene que ser remolcado a puerto de refugio. Los gastos de remolque son considerables. El armador declara avería gruesa. ¿Puede incluir los gastos de remolque en la liquidación de avería gruesa?",
+      "o": [
+        "No, los gastos de remolque son siempre por cuenta del armador.",
+        "Sí, si el remolque fue necesario para la seguridad común del buque y la carga después de un evento que puso en peligro a ambos.",
+        "Solo si el remolque fue contratado antes de la colisión.",
+        "No, si el remolque fue a un puerto cercano."
+      ],
+      "c": 1,
+      "e": "Los gastos de remolque a un puerto de refugio, si son necesarios para la seguridad común de la aventura (buque y carga) después de un siniestro, son considerados gastos de avería gruesa y se distribuyen entre todos los intereses."
+    },
+    {
+      "q": "Un buque carga mercancía en varios puertos. En el primer puerto de carga, se emite un conocimiento de embarque 'limpio' (sin anotaciones). En el segundo puerto, antes de zarpar, se descubre que parte de la mercancía del primer puerto está dañada por un problema de estiba ocurrido en ese puerto. ¿Quién es responsable?",
+      "o": [
+        "El capitán, por no revisar la estiba en el primer puerto.",
+        "El naviero, por la culpa comercial de sus estibadores en el primer puerto.",
+        "El cargador del primer puerto, por entregar la mercancía en mal estado.",
+        "El capitán del primer puerto."
+      ],
+      "c": 1,
+      "e": "El daño ocurrió en el primer puerto, bajo la custodia del naviero. La emisión de un conocimiento de embarque limpio crea una presunción en contra del naviero de que la mercancía estaba en buen estado. El naviero es responsable de la mala estiba (culpa comercial)."
+    },
+    {
+      "q": "Un asegurador de carga paga a su asegurado por la pérdida total de su mercancía, ocurrida por una colisión causada por negligencia de otro buque. Una vez pagada la indemnización, ¿qué puede hacer el asegurador?",
+      "o": [
+        "Nada, ya pagó y asumió la pérdida.",
+        "Ejercer la acción de subrogación, colocándose en el lugar de su asegurado para reclamar al armador del buque culpable los daños pagados.",
+        "Reclamar al gobierno del pabellón del buque culpable.",
+        "Demandar a su propio reasegurador."
+      ],
+      "c": 1,
+      "e": "El principio de **subrogación** permite al asegurador, una vez pagada la indemnización a su asegurado, ejercer las acciones que este tenía contra el tercero responsable del daño, para recuperar lo pagado."
+    },
+    {
+      "q": "Un buque, después de entregar la carga, se hunde en el puerto por una vía de agua no detectada. Los restos del naufragio obstruyen un canal de navegación. La autoridad portuaria ordena al armador remover los restos. ¿Qué seguro del armador cubre los costos de remoción de restos (wreck removal)?",
+      "o": [
+        "El seguro de casco (H&M), porque cubre la pérdida del buque.",
+        "El seguro P&I, que suele incluir la cobertura de remoción de restos como parte de su responsabilidad civil.",
+        "Ningún seguro, es un costo del armador.",
+        "El seguro de la carga."
+      ],
+      "c": 1,
+      "e": "La remoción de restos (wreck removal) es una cobertura estándar de los Clubes P&I, ya que es una obligación legal del armador que puede generar grandes costos y responsabilidades con las autoridades portuarias."
+    },
+    {
+      "q": "Un armador tiene un P&I Club. Al final del año de cobertura, el club ha tenido que pagar muchos siniestros. El club emite una 'llamada de capital' (supplementary call) a todos sus miembros. ¿Es esto legal?",
+      "o": [
+        "No, los clubes P&I no pueden hacer eso.",
+        "Sí, porque los clubes P&I son mutualidades sin ánimo de lucro. Si los siniestros superan las primas (llamadas iniciales), pueden hacer llamadas adicionales a los armadores miembros para cubrir el déficit.",
+        "Solo si el armador así lo aceptó en un contrato separado.",
+        "No, si el armador ya pagó su prima anual."
+      ],
+      "c": 1,
+      "e": "Los P&I Clubs son mutuales. Funcionan con un sistema de 'llamadas' (calls). Si las primas iniciales no son suficientes, el club puede hacer una 'llamada suplementaria' a todos los miembros para mutualizar las pérdidas extraordinarias, una característica distintiva de este tipo de seguro."
+    },
+    {
+      "q": "Un cargador demanda al naviero. El tribunal competente es el de la jurisdicción donde ocurrió el siniestro. El naviero, antes de contestar la demanda, constituye un fondo de limitación de responsabilidad por el valor del buque ante ese tribunal. ¿Qué efecto tiene esto?",
+      "o": [
+        "Ninguno, el juicio continúa.",
+        "El naviero queda exento de pagar si constituye el fondo.",
+        "Una vez constituido el fondo, cualquier reclamante solo puede dirigirse contra ese fondo, y el buque no puede ser objeto de otras medidas cautelares (como el embargo).",
+        "El cargador debe aceptar ese fondo como pago total."
+      ],
+      "c": 2,
+      "e": "La constitución de un fondo de limitación de responsabilidad es un mecanismo procesal que permite al naviero concentrar todas las reclamaciones en un solo lugar y por un monto limitado. Una vez constituido, los bienes del naviero (como otros buques) quedan protegidos contra embargos por esas mismas reclamaciones."
+    },
+    {
+      "q": "Un buque es detenido por la Capitanía de Puerto por deficiencias graves de seguridad (casco corroído, equipos de navegación averiados). El armador no tiene dinero para reparar. El buque queda inmovilizado meses. ¿Qué puede pasar con el buque y la tripulación?",
+      "o": [
+        "El buque puede ser vendido por la autoridad para pagar las deudas (incluyendo salarios de la tripulación, que tienen privilegio marítimo).",
+        "La tripulación debe seguir a bordo sin cobrar.",
+        "El armador puede abandonar el buque.",
+        "La capitanía debe repararlo."
+      ],
+      "c": 0,
+      "e": "Si el armador no puede o no quiere reparar el buque, este puede ser abandonado. La autoridad, para resolver la situación (riesgo a la navegación, deuda portuaria, salarios), puede iniciar un proceso de venta forzosa del buque. Los salarios de la tripulación son un crédito privilegiado con prioridad en el pago."
+    },
+    {
+      "q": "Un práctico sube a bordo y nota que el capitán está ebrio. El práctico se niega a pilotar y reporta el hecho a la Capitanía. El buque no puede zarpar. ¿Cuáles son las consecuencias para el capitán y el armador?",
+      "o": [
+        "Ninguna, el capitán puede descansar y zarpar al día siguiente.",
+        "El capitán puede ser sancionado administrativamente (multa, suspensión de licencia). El armador puede ser responsable por no garantizar una dotación apta (falta de navegabilidad).",
+        "El práctico debe pilotar igual.",
+        "Solo el capitán es responsable, el armador no."
+      ],
+      "c": 1,
+      "e": "Tener un capitán ebrio para una maniobra es una falta grave de navegabilidad en cuanto a la dotación. El capitán enfrenta sanciones. El armador es responsable por no proveer una tripulación competente y apta para la navegación, y puede ser sujeto de sanciones e investigaciones."
+    },
+    {
+      "q": "Un cargador envía mercancía en un buque que, por su alto valor, declara en el conocimiento de embarque un valor de US$ 1,000,000 y paga un flete adicional. Durante el viaje, la mercancía se pierde por un error de navegación del capitán. ¿Cuánto recibirá el cargador?",
+      "o": [
+        "Nada, por culpa náutica.",
+        "US$ 500, por el límite por bulto.",
+        "US$ 1,000,000, porque hizo una declaración de valor en el B/L.",
+        "2 DEG/kg, si es superior a US$ 1,000,000."
+      ],
+      "c": 2,
+      "e": "La **declaración de valor** en el conocimiento de embarque, con el correspondiente pago de un flete ad valorem, rompe los límites de responsabilidad del naviero. En caso de pérdida, el naviero responde por el valor declarado."
+    },
+    {
+      "q": "Una huelga de trabajadores portuarios en el puerto de destino impide la descarga de un buque durante dos semanas. El buque tiene que esperar, incurriendo en costos de estadía (demurrage) y la carga perecedera se daña. ¿Quién asume la pérdida por el daño a la carga?",
+      "o": [
+        "El naviero, por no poder descargar a tiempo.",
+        "El cargador, porque la huelga es una causa de exoneración para el naviero (ej. en las Reglas de La Haya).",
+        "El operador del puerto, por la huelga.",
+        "El seguro de huelgas (si se contrató)."
+      ],
+      "c": 1,
+      "e": "Las huelgas son una de las causales de exoneración de responsabilidad para el transportador marítimo en la mayoría de los regímenes (incluyendo Haya-Visby). El naviero no responde por los daños a la carga causados por la demora derivada de la huelga."
+    },
+    {
+      "q": "Un armador vende un buque 'tal como está' a un comprador. En el momento de la entrega, el buque tiene una falla oculta en el eje de la hélice que el vendedor conocía y no reveló. Meses después, la falla causa una avería. ¿Puede el comprador reclamar al vendedor?",
+      "o": [
+        "No, porque la venta fue 'tal como está'.",
+        "Sí, por vicios ocultos (defectos latentes) que el vendedor conocía y no declaró de buena fe.",
+        "No, si pasaron meses.",
+        "Sí, pero solo si la falla era evidente."
+      ],
+      "c": 1,
+      "e": "La cláusula 'tal como está' no exime al vendedor de su obligación de responder por los vicios ocultos que conocía y no declaró al comprador. El comprador puede ejercer acciones legales por dolo o por incumplimiento de la garantía de saneamiento por vicios ocultos."
+    },
+    {
+      "q": "Un capitán, en una situación de emergencia y sin tiempo para consultar, decide varar intencionalmente su buque en una playa para evitar que se hunda en aguas profundas, salvando así la vida de la tripulación y parte de la carga. ¿Se considera esto un acto de avería gruesa?",
+      "o": [
+        "No, la varadura intencional nunca es avería gruesa.",
+        "Sí, si la decisión fue razonable y tuvo éxito en salvar parte de la aventura marítima, la varadura intencional es un sacrificio de avería gruesa.",
+        "Solo si se salva toda la carga.",
+        "No, es un acto de autoridad del capitán, no un sacrificio."
+      ],
+      "c": 1,
+      "e": "La **varadura intencional** (sacrificar el buque varándolo) para evitar un mal mayor (hundimiento) y salvar la vida y el resto de la propiedad es un clásico ejemplo de acto de avería gruesa. Los costos de reflotamiento y reparación del buque, y las pérdidas sufridas, se distribuyen."
+    },
+    {
+      "q": "Un cargador recibe un aviso de su agente de que el buque en el que viaja su mercancía ha llegado a puerto, pero que no le entregarán la carga hasta que firme un 'Average Bond' y pague una contribución por avería gruesa. ¿Puede el naviero retener la carga legalmente?",
+      "o": [
+        "No, la retención de la carga es ilegal.",
+        "Sí, el naviero tiene un derecho de retención (lien) sobre la carga para garantizar el pago de la contribución a la avería gruesa.",
+        "Solo si el cargador no tiene seguro.",
+        "No, si el cargador ya pagó el flete."
+      ],
+      "c": 1,
+      "e": "El naviero tiene un derecho de retención legal o contractual sobre la carga hasta que el consignatario garantice (mediante Average Bond o Average Guarantee) y pague su contribución a la avería gruesa. Es la única forma de asegurar que todos los interesados contribuyan."
+    },
+    {
+      "q": "Un buque atraca en un muelle. Durante la noche, sin que nadie se percate, un contenedor cae al agua desde la cubierta del buque. A la mañana siguiente, el contenedor es encontrado flotando. No hay testigos. ¿Quién es responsable de la pérdida?",
+      "o": [
+        "El naviero, porque la carga estaba bajo su custodia y no puede probar la causa de la pérdida.",
+        "El cargador, porque no puede probar que la culpa fue del naviero.",
+        "El operador del muelle, porque ocurrió en su terminal.",
+        "Nadie, es un hecho fortuito."
+      ],
+      "c": 0,
+      "e": "En el derecho del transporte, una vez que el cargador prueba que entregó la mercancía en buen estado y que llegó dañada o no llegó, se presume la responsabilidad del transportador (naviero). Corresponde al naviero probar que la pérdida ocurrió por una causa que lo exonere (ej. culpa náutica, caso fortuito). Si no puede probarlo, responde."
+    },
+    {
+      "q": "Un capitán, por un error de navegación, causa una colisión. Durante la investigación, el capitán y el práctico dan versiones contradictorias. El VDR (Voyage Data Recorder) del buque, sin embargo, contiene todas las conversaciones del puente y los datos de la maniobra. ¿Qué valor tiene el VDR en la investigación?",
+      "o": [
+        "Es una prueba más, sujeta a interpretación.",
+        "Es una prueba objetiva y fundamental que puede desvirtuar las declaraciones subjetivas de los implicados.",
+        "No se puede usar por confidencialidad.",
+        "Solo sirve para temas de mantenimiento."
+      ],
+      "c": 1,
+      "e": "El VDR es la 'caja negra' del buque. Proporciona evidencia objetiva y continua de los eventos, conversaciones y datos técnicos. En una investigación, suele ser la prueba más fiable para determinar la causa de un siniestro, por encima de testimonios contradictorios."
+    },
+    {
+      "q": "Un buque sufre un abordaje. El capitán del buque agresor, en su declaración ante la Capitanía, miente sobre los hechos para eximir a su armador de responsabilidad. Meses después, se descubre la mentira gracias al VDR. ¿Qué consecuencias puede enfrentar el capitán?",
+      "o": [
+        "Ninguna, porque estaba defendiendo a su empresa.",
+        "Puede enfrentar cargos por falso testimonio o fraude procesal, además de las sanciones administrativas de la Capitanía.",
+        "Solo una sanción administrativa leve.",
+        "El armador puede despedirlo, pero no hay más consecuencias."
+      ],
+      "c": 1,
+      "e": "Mentir en una investigación oficial por un siniestro marítimo es una falta grave que puede tener consecuencias penales (falso testimonio) y administrativas (suspensión o cancelación de la licencia). También puede afectar la credibilidad del armador en el proceso."
+    },
+    {
+      "q": "Un armador recibe una reclamación millonaria por daños a un muelle. Su P&I Club le sugiere que constituya un fondo de limitación de responsabilidad. ¿Cuál es la principal ventaja de hacerlo?",
+      "o": [
+        "Evitar pagar cualquier indemnización.",
+        "Centralizar todas las reclamaciones en un solo tribunal y limitar su responsabilidad al monto del fondo, evitando embargos a otros buques de su flota.",
+        "Ganar tiempo para preparar la defensa.",
+        "Transferir la responsabilidad al práctico."
+      ],
+      "c": 1,
+      "e": "La principal ventaja de constituir un fondo de limitación es la protección patrimonial. Una vez constituido, ningún otro bien del armador (como sus otros buques) puede ser embargado por las mismas reclamaciones, y todos los reclamantes deben dirigirse contra el fondo, cuyo monto está limitado por ley."
+    },
+    {
+      "q": "Un buque, navegando por un canal angosto, se encuentra de frente con otro buque. No hay acuerdo sobre quién debe maniobrar. El capitán del primer buque, asumiendo que el otro va a ceder el paso, mantiene su velocidad y rumbo. Colisionan. ¿Qué principio de prevención de abordajes se violó?",
+      "o": [
+        "El de mantener la velocidad.",
+        "El de no asumir que el otro va a actuar correctamente y la obligación de actuar positivamente para evitar la colisión (Regla 2 y 17 del Reglamento Internacional para Prevenir Abordajes).",
+        "El de comunicación por radio.",
+        "El de preferencia de paso."
+      ],
+      "c": 1,
+      "e": "Las Reglas de Navegación (RIPA) establecen que, incluso si un buque tiene la vía de agua, tiene la obligación de actuar para evitar la colisión si el otro no está tomando la acción adecuada. Asumir que el otro va a hacer lo correcto y no tomar acción propia es una negligencia que puede constituir culpa náutica."
+    },
+    {
+      "q": "Un oficial de guardia, durante su turno, se distrae con su teléfono personal y no nota que el buque se está desviando de su rumbo hacia una zona de bajos fondos. El buque vara. ¿Quién es responsable?",
+      "o": [
+        "El capitán, por no supervisar al oficial.",
+        "El oficial de guardia, por su negligencia personal (constituye culpa náutica). El armador responde ante terceros, pero puede tomar acciones contra el oficial.",
+        "El armador, siempre.",
+        "El práctico, si lo hubiera."
+      ],
+      "c": 1,
+      "e": "La negligencia del oficial de guardia es un acto de culpa náutica. El armador responde por los daños a terceros (el fondo marino, el buque mismo), pero el oficial es personalmente responsable por su negligencia y puede enfrentar sanciones disciplinarias y laborales."
+    },
+    {
+      "q": "Un armador, para ahorrar costos, reduce la tripulación de su buque al mínimo legal, pero esto significa que los oficiales tienen guardias más largas y descansan menos. Tras varios días, un oficial se duerme en guardia y el buque colisiona. ¿Responde el armador?",
+      "o": [
+        "No, porque el oficial se durmió (culpa náutica).",
+        "Sí, porque la fatiga de la tripulación inducida por una dotación insuficiente constituye una falta de navegabilidad (unseaworthiness).",
+        "Sí, pero puede limitar su responsabilidad.",
+        "No, si el oficial era competente."
+      ],
+      "c": 1,
+      "e": "Tener una dotación tan reducida que provoca fatiga crónica en los oficiales es una falta de navegabilidad. El armador es responsable por no proveer una tripulación que pueda desempeñar sus funciones de manera segura. La fatiga del oficial es una consecuencia de esa falta del armador."
+    },
+    {
+      "q": "Un buque tanque, mientras descarga en una terminal, suelta accidentalmente una manguera y derrama una pequeña cantidad de crudo en el muelle. La terminal limpia el derrame y le pasa la factura al buque. ¿Qué seguro del buque debe responder?",
+      "o": [
+        "El seguro de casco (H&M).",
+        "El seguro P&I, que cubre la responsabilidad por contaminación y los costos de limpieza.",
+        "El seguro de la carga.",
+        "El seguro de la terminal."
+      ],
+      "c": 1,
+      "e": "Los costos de limpieza por contaminación (incluso pequeña) derivada de las operaciones del buque son una responsabilidad civil típica cubierta por el seguro P&I del armador."
+    },
+    {
+      "q": "Un cargador reclama al naviero por daños a la carga. El naviero invoca la excepción de 'peligro del mar'. El cargador replica que el buque no era apto para enfrentar ese peligro porque sus escotillas no eran estancas. ¿Quién debe probar qué?",
+      "o": [
+        "El cargador debe probar que las escotillas no eran estancas.",
+        "El naviero debe probar que las escotillas eran estancas y que el buque era navegable.",
+        "El juez debe investigar de oficio.",
+        "Nadie, se presume que el buque era navegable."
+      ],
+      "c": 1,
+      "e": "Aunque el naviero invoca una causal de exoneración (peligro del mar), el cargador puede contrarrestar alegando falta de navegabilidad. En este contexto, el naviero tiene la carga de probar que el buque era navegable al inicio del viaje (que las escotillas estaban en buen estado) para poder beneficiarse de la exoneración."
+    },
+    {
+      "q": "Un buque, por un error de maniobra, rompe una línea de amarre de otro buque atracado. El buque atracado suelta amarras y colisiona con el muelle. ¿Quién responde por los daños al muelle?",
+      "o": [
+        "Solo el primer buque, por causar la rotura de la amarra.",
+        "Solo el segundo buque, por no tener amarres suficientes.",
+        "El primer buque es el responsable directo de la cadena de eventos. Responde por los daños al muelle, y también por los daños al segundo buque.",
+        "El muelle, por no tener defensas adecuadas."
+      ],
+      "c": 2,
+      "e": "La causa eficiente del daño es el error del primer buque. Es responsable de todas las consecuencias directas de su acción, incluyendo la colisión del segundo buque contra el muelle."
+    },
+    {
+      "q": "Un cargador contrata el transporte de su mercancía en un buque que opera bajo un contrato de fletamento por tiempo. El conocimiento de embarque es emitido por el capitán en nombre del fletador. ¿Quién es el transportador contractual (carrier) frente al cargador?",
+      "o": [
+        "El armador del buque.",
+        "El capitán.",
+        "El fletador (time charterer), que es quien emite el conocimiento de embarque.",
+        "El agente marítimo."
+      ],
+      "c": 2,
+      "e": "En un fletamento por tiempo, si el capitán firma el conocimiento de embarque por cuenta del fletador (como suele ocurrir), el transportador contractual frente al cargador es el fletador, no el armador. El cargador dirige su acción contra el fletador."
+    },
+    {
+      "q": "Un armador vende un buque a un comprador. En el contrato de compraventa, se establece que el buque se entregará 'con todos sus equipos y pertenencias'. En el momento de la entrega, el vendedor ha retirado el ancla de reserva. ¿Puede el comprador reclamar?",
+      "o": [
+        "No, si el ancla no estaba en el inventario.",
+        "Sí, el ancla de reserva se considera una 'pertenencia' del buque y debe ser entregada.",
+        "No, si el vendedor la necesitaba para otro buque.",
+        "Sí, pero debe pagar un extra."
+      ],
+      "c": 1,
+      "e": "En la compraventa de un buque, los 'equipos y pertenencias' incluyen todos los elementos necesarios para su operación normal. El ancla de reserva es parte de esos equipos. El vendedor incumple el contrato si la retira sin acuerdo."
+    },
+    {
+      "q": "Un práctico, durante la maniobra, ordena 'todo atrás'. El capitán repite la orden al oficial de máquinas. El oficial, por error, pone la máquina 'todo avante'. Se produce una colisión. ¿Quién es responsable?",
+      "o": [
+        "Solo el oficial de máquinas, por su error.",
+        "El capitán, por no verificar que la orden se ejecutó correctamente (su deber de supervisión).",
+        "El práctico, por dar la orden.",
+        "La responsabilidad es compartida entre el oficial (error) y el capitán (falta de supervisión). El armador responde."
+      ],
+      "c": 3,
+      "e": "El error del oficial es una clara negligencia (culpa náutica). Sin embargo, el capitán tiene el deber de supervisar y verificar que las órdenes críticas se ejecuten correctamente, especialmente en maniobra. Su falta de verificación también es negligencia. El armador responde por ambas."
+    },
+    {
+      "q": "Un buque, después de una colisión, es declarado pérdida total constructiva (su reparación cuesta más que su valor). El seguro de casco (H&M) paga al armador el valor asegurado del buque. ¿Qué pasa con los restos del naufragio?",
+      "o": [
+        "El seguro se queda con los restos (derecho de subrogación sobre los restos).",
+        "El armador debe removerlos a su costo.",
+        "Los restos pasan a ser propiedad del estado.",
+        "El seguro paga y el armador mantiene la propiedad de los restos."
+      ],
+      "c": 0,
+      "e": "Cuando el seguro de casco paga una pérdida total (constructiva o real), se subroga en los derechos del asegurado sobre los restos. El asegurador puede venderlos para recuperar parte del valor pagado. La responsabilidad de la remoción de restos sigue siendo del armador, pero puede estar cubierta por su P&I."
+    },
+    {
+      "q": "Un buque transporta un contenedor con mercancía de alto valor. El cargador no declara el valor en el conocimiento de embarque. El buque se hunde en una colisión y el contenedor se pierde. El cargador reclama al armador del buque causante de la colisión. ¿Cuál es el límite de responsabilidad de ese armador?",
+      "o": [
+        "El valor real de la mercancía.",
+        "US$ 500 por el contenedor, o el límite por tonelaje de su buque (Convenio de Londres), lo que resulte aplicable a la reclamación.",
+        "El valor declarado en la factura comercial.",
+        "2 DEG por kg, si es superior a US$ 500."
+      ],
+      "c": 1,
+      "e": "El armador del buque causante de la colisión responde extracontractualmente. Su responsabilidad puede estar limitada por el Convenio de Londres de 1976 (por el arqueo de su buque) para el conjunto de reclamaciones de un mismo siniestro. El límite por bulto (US$ 500) es propio del contrato de transporte, no aplica en este caso extracontractual. El límite será el que resulte de aplicar el Convenio de Londres a los daños materiales."
+    },
+    {
+      "q": "Un buque sufre un incendio en la cocina. El capitán ordena usar los extintores, pero estos están vencidos y no funcionan. El incendio se propaga y causa daños mayores. ¿Responde el armador por los daños agravados?",
+      "o": [
+        "No, el incendio es una causa de exoneración.",
+        "Sí, porque la falta de mantenimiento de los equipos de seguridad (extintores vencidos) constituye una falta de navegabilidad que agrava el daño.",
+        "Sí, pero solo si el incendio fue culpa de la tripulación.",
+        "No, si el capitán intentó apagarlo."
+      ],
+      "c": 1,
+      "e": "Tener extintores vencidos es una falta de navegabilidad. Aunque el incendio inicial pudiera ser una causa exonerable, la agravación del daño por la falta de medios para combatirlo es responsabilidad del armador por su falta de diligencia."
+    },
+    {
+      "q": "Un fletador por tiempo da instrucciones al capitán de navegar a una zona declarada de alto riesgo por piratería, para recoger una carga con una prima de flete muy alta. El capitán protesta, pero el fletador insiste por escrito. El buque es atacado y la carga robada. ¿Quién responde por la pérdida de la carga?",
+      "o": [
+        "El armador, por no negarse a ir.",
+        "El fletador, porque asumió el riesgo al dar la instrucción a sabiendas. La carga era de su cliente.",
+        "El capitán, por aceptar.",
+        "Nadie, es un riesgo de guerra."
+      ],
+      "c": 1,
+      "e": "La instrucción del fletador de navegar a una zona de alto riesgo, a pesar de la protesta del capitán, es una instrucción comercial que aumenta el riesgo. El fletador asume las consecuencias de esa decisión. La pérdida de la carga (de su cliente) es responsabilidad suya, y su seguro P&I o de carga debería cubrirla, pero el armador puede tener una acción contra el fletador por el daño al buque."
+    },
+    {
+      "q": "Un oficial de puente, durante la guardia, ve una luz que parece ser de otro buque, pero no está seguro. No toma ninguna acción y minutos después, el buque colisiona con una embarcación menor sin luces. ¿Tuvo el oficial alguna culpa?",
+      "o": [
+        "No, porque la otra embarcación no tenía luces.",
+        "Sí, si existía duda sobre un peligro potencial, la Regla 7 (RIPA) obliga a asumir que existe y tomar acción temprana para evitarlo.",
+        "Sí, pero la culpa es del otro buque por no tener luces.",
+        "No, si la velocidad era la adecuada."
+      ],
+      "c": 1,
+      "e": "La Regla 7 del RIPA establece que 'para determinar si existe riesgo de abordaje se tendrán en cuenta, entre otras, las siguientes circunstancias: [...] si hay alguna duda sobre la existencia de tal riesgo, se considerará que existe'. El oficial debió asumir el riesgo y tomar medidas."
+    },
+    {
+      "q": "Un buque fondea en una rada. El ancla no se fija bien y el buque garrea (deriva) hacia otro buque fondeado, colisionando con él. La investigación revela que el freno del ancla no había sido revisado en años. ¿Quién es responsable?",
+      "o": [
+        "El capitán, por no asegurar que el ancla estuviera bien fondeada.",
+        "El armador, por la falta de mantenimiento del equipo de fondeo (falta de navegabilidad).",
+        "El oficial encargado del fondeo.",
+        "Es un caso fortuito."
+      ],
+      "c": 1,
+      "e": "El mal estado del freno del ancla es una falta de navegabilidad imputable al armador por falta de mantenimiento. El armador responde por los daños causados por la colisión."
+    },
+    {
+      "q": "Un cargador demanda al naviero por daños a la carga. El naviero, para eximirse, alega que el daño fue causado por un vicio propio de la mercancía (ej. fermentación interna). ¿Quién tiene la carga de la prueba del vicio propio?",
+      "o": [
+        "El cargador, debe probar que la mercancía no tenía vicios.",
+        "El naviero, debe probar que el daño se debió a un vicio propio y no a su negligencia.",
+        "El juez, mediante peritos.",
+        "Nadie, se presume que la carga no tenía vicios."
+      ],
+      "c": 1,
+      "e": "La excepción de 'vicio propio' es una causal de exoneración para el naviero. Por lo tanto, es el naviero quien tiene la carga de probar que el daño fue causado por una característica inherente a la propia mercancía y no por su falta de cuidado (culpa comercial)."
+    },
+    {
+      "q": "Un buque transporta un lote de fruta. Llega a destino con parte de la fruta podrida. El naviero alega que la podredumbre se debió a un retraso causado por un bloqueo del canal de Suez. El cargador alega que la ventilación durante el viaje fue deficiente. ¿A quién corresponde probar qué?",
+      "o": [
+        "El cargador debe probar la mala ventilación.",
+        "El naviero debe probar que la ventilación fue adecuada y que el daño se debió al retraso (causa exonerable).",
+        "El juez debe determinar la causa principal.",
+        "Ambos deben probar sus afirmaciones."
+      ],
+      "c": 1,
+      "e": "El cargador probó la entrega en mal estado. El naviero invoca una causa de exoneración (bloqueo). Para beneficiarse de ella, el naviero debe probar que el daño fue causado por esa causa y, además, que tomó todas las medidas razonables para mitigar el daño (como una ventilación adecuada durante el retraso). La prueba de la diligencia recae sobre el naviero."
+    },
+    {
+      "q": "Un buque, por un error de navegación, se sale del canal y daña un cable submarino de telecomunicaciones. El dueño del cable reclama al armador. ¿Puede el armador limitar su responsabilidad?",
+      "o": [
+        "No, los daños a cables están excluidos de la limitación.",
+        "Sí, bajo el Convenio de Londres 1976, los daños a cables submarinos son reclamaciones limitables.",
+        "Solo si el cable no estaba señalizado en la carta.",
+        "No, si el error fue del capitán."
+      ],
+      "c": 1,
+      "e": "El Convenio de Londres de 1976 sobre Limitación de la Responsabilidad incluye las reclamaciones por daños a cables submarinos como una de las categorías de reclamaciones sujetas a limitación. El armador puede constituir un fondo por el arqueo de su buque."
+    },
+    {
+      "q": "Un remolcador, durante una maniobra de asistencia en puerto, por un error de su capitán, golpea y daña el casco del buque asistido. ¿Quién responde por los daños al buque?",
+      "o": [
+        "El capitán del remolcador.",
+        "El armador del remolcador, a través de su seguro P&I o de casco.",
+        "El armador del buque asistido, porque el remolcador actuaba bajo sus órdenes.",
+        "El práctico, si estaba a bordo."
+      ],
+      "c": 1,
+      "e": "El remolcador es una entidad independiente. Su armador es responsable de los daños causados por su tripulación durante la prestación del servicio de remolque, a menos que el contrato de remolque establezca una exoneración (lo cual es poco común en daños al casco del buque remolcado)."
+    },
+    {
+      "q": "Un práctico sube a bordo. El capitán le informa que el timón tiene un pequeño retraso en responder. El práctico no toma esto en cuenta y, durante la maniobra, ordena un cambio de rumbo muy brusco. El buque no responde a tiempo y colisiona. ¿Quién es responsable?",
+      "o": [
+        "El capitán, por no informar adecuadamente.",
+        "El práctico, por no incorporar esa información crítica en su plan de maniobra.",
+        "El armador, por tener un timón defectuoso (falta de navegabilidad).",
+        "El capitán y el práctico, solidariamente."
+      ],
+      "c": 1,
+      "e": "El intercambio de información entre capitán y práctico es vital. El capitán cumplió con informar. El práctico, como asesor experto, debió adaptar su maniobra a las características del buque. Ignorar esa información es una negligencia que lo hace responsable."
+    },
+    {
+      "q": "Un cargador de productos químicos entrega la mercancía en un contenedor cisterna (tank container). El capitán firma el conocimiento de embarque 'limpio' sin inspeccionar el interior. Al llegar a destino, se descubre que el contenedor tiene una fuga y parte de la carga se ha perdido. ¿Quién responde?",
+      "o": [
+        "El cargador, por entregar un contenedor defectuoso.",
+        "El naviero, porque al firmar un B/L limpio, asume que el contenedor y su carga estaban en buen estado externamente, pero no por vicios internos no detectables.",
+        "El capitán, por no inspeccionar.",
+        "El fabricante del contenedor."
+      ],
+      "c": 1,
+      "e": "El conocimiento de embarque 'limpio' solo certifica el buen estado aparente de la mercancía y su embalaje. Si la fuga era interna y no detectable por una inspección razonable externa, el naviero no es responsable por ese vicio oculto del contenedor/carga. La responsabilidad puede recaer en el cargador."
+    },
+    {
+      "q": "Un buque, en una tormenta, escora peligrosamente. El capitán ordena inundar un tanque de lastre para estabilizar el buque, pero la válvula de inundación está bloqueada por óxido. El buque casi zozobra. ¿Es responsable el armador?",
+      "o": [
+        "No, fue una emergencia en la tormenta.",
+        "Sí, la válvula bloqueada es una falta de mantenimiento y de navegabilidad. Pone en riesgo al buque y a la carga.",
+        "Sí, pero solo si la válvula era crítica.",
+        "No, si la tormenta era inusual."
+      ],
+      "c": 1,
+      "e": "La válvula de lastre bloqueada es una clara falta de mantenimiento y, por tanto, de navegabilidad. El armador es responsable de garantizar que todos los equipos críticos estén operativos. Poner al buque en riesgo por esta falla es responsabilidad suya."
+    },
+    {
+      "q": "Un armador demanda al constructor naval porque el buque nuevo que le entregó tiene un defecto de diseño en el sistema de achique que provocó una vía de agua y daños. ¿Qué tipo de acción tiene el armador?",
+      "o": [
+        "Una acción por incumplimiento del contrato de construcción y por vicios ocultos.",
+        "Ninguna, porque ya aceptó el buque.",
+        "Una acción contra su seguro de casco.",
+        "Una acción de avería gruesa."
+      ],
+      "c": 0,
+      "e": "El contrato de construcción naval es un contrato de obra. Si el buque tiene defectos de diseño (vicios ocultos), el armador puede reclamar al constructor por incumplimiento contractual, dentro de los plazos de garantía estipulados o legales."
+    },
+    {
+      "q": "Un buque fletado a casco desnudo es embargado por una deuda del fletador (no relacionada con la operación del buque). El propietario del buque (armador registral) reclama su liberación. ¿Tiene derecho?",
+      "o": [
+        "No, el buque responde por las deudas de quien lo opera (el fletador).",
+        "Sí, porque en el bareboat charter, el propietario no es responsable de las deudas del fletador, y el embargo de un bien de su propiedad por deudas de un tercero (el fletador) es ilegal.",
+        "Sí, pero solo si no había notificado el contrato.",
+        "No, si el embargo fue ordenado por un tribunal."
+      ],
+      "c": 1,
+      "e": "En un fletamento a casco desnudo, el fletador asume la posición de armador. El propietario no es responsable de las deudas operacionales o comerciales del fletador. El embargo del buque por deudas del fletador afecta a un bien que no es de su propiedad, por lo que el propietario tiene derecho a solicitar el levantamiento del embargo."
+    },
+    {
+      "q": "Un buque sufre un abordaje en alta mar. Ambos buques tienen banderas de diferentes países. ¿Dónde se puede demandar?",
+      "o": [
+        "Solo en el país del buque demandado.",
+        "Solo en el país del buque demandante.",
+        "Puede haber varias jurisdicciones competentes: el lugar del abordaje (alta mar, difícil), el puerto de arribo de cualquiera de los buques, o donde se pueda embargar un buque del demandado.",
+        "En un tribunal internacional."
+      ],
+      "c": 2,
+      "e": "En derecho internacional, hay varias opciones. La más común es demandar en el lugar donde se pueda obtener jurisdicción, que suele ser el puerto donde arriba el buque demandado o donde se pueda embargar un buque hermano, siempre que la ley local lo permita."
+    },
+    {
+      "q": "Un capitán, para salvar la vida de un tripulante herido de gravedad, desvía el buque de su ruta hacia el puerto más cercano. Este desvío causa un retraso en la entrega de la carga. ¿Puede el naviero ser responsable por el retraso?",
+      "o": [
+        "Sí, el desvío siempre genera responsabilidad.",
+        "No, el desvío para salvar vidas humanas está justificado y no se considera una desviación que afecte el contrato de transporte (desviación razonable).",
+        "Sí, pero el seguro P&I lo cubre.",
+        "No, si el cargador fue informado."
+      ],
+      "c": 1,
+      "e": "El desvío para salvar vidas humanas en el mar es un deber moral y legal. Se considera una 'desviación razonable' y no constituye un incumplimiento del contrato de transporte que pueda generar responsabilidad por el retraso resultante."
+    },
+    {
+      "q": "Un buque llega a puerto con la carga dañada. El cargador reclama. El naviero presenta un informe pericial que concluye que el daño se debió a un vicio propio de la mercancía. El cargador no presenta ninguna prueba en contra. ¿Qué decide el juez?",
+      "o": [
+        "Falla a favor del cargador, porque el naviero no probó su diligencia.",
+        "Falla a favor del naviero, porque logró probar la causa de exoneración (vicio propio) con un peritaje no controvertido.",
+        "Ordena un nuevo peritaje de oficio.",
+        "Declara la responsabilidad compartida."
+      ],
+      "c": 1,
+      "e": "El naviero cumplió con su carga probatoria al presentar un peritaje que respalda su excepción. Si el cargador no controvierte esa prueba (no presenta otra prueba pericial que la desvirtúe), el juez puede dar por probado el vicio propio y eximir al naviero."
+    },
+    {
+      "q": "Un asegurador de carga paga a su asegurado por una pérdida. Luego, ejerce la subrogación y demanda al naviero. El naviero, en su defensa, alega que el asegurado (el cargador) había incurrido en una falta que lo exonera (ej. embalaje deficiente). ¿Puede el naviero oponer esa defensa contra el asegurador subrogado?",
+      "o": [
+        "No, porque el asegurador es un tercero de buena fe.",
+        "Sí, porque el asegurador subrogado se coloca en la posición del asegurado y asume las ventajas y desventajas de su posición. El naviero puede oponer las mismas defensas que tendría contra el cargador.",
+        "Sí, pero solo si lo alega en la contestación.",
+        "No, si el asegurador ya pagó."
+      ],
+      "c": 1,
+      "e": "La subrogación transfiere los derechos del asegurado al asegurador, pero también las cargas y defensas que el demandado (naviero) pudiera haber opuesto al asegurado. El naviero puede oponer las mismas excepciones (como embalaje deficiente) contra el asegurador subrogado."
+    },
+    {
+      "q": "Un buque es detenido por la Capitanía de Puerto por una deficiencia grave (ej. equipo de radio averiado). El capitán llama al agente para que traiga el repuesto. Mientras tanto, el buque está inmovilizado. ¿Quién paga los costos de la estadía (demurrage) durante este periodo?",
+      "o": [
+        "El cargador, porque la carga está a bordo.",
+        "El armador, porque la deficiencia es responsabilidad suya.",
+        "La Capitanía, por inmovilizar el buque.",
+        "El fletador, si el buque está fletado por tiempo."
+      ],
+      "c": 1,
+      "e": "La inmovilización se debe a una falla del buque, que es responsabilidad del armador. El armador asume los costos de la estadía durante la reparación, así como las posibles multas."
+    },
+    {
+      "q": "Un buque, por un error de comunicación, no recibe la orden de cargar un contenedor en el puerto de origen. El contenedor queda en el muelle. ¿Quién es responsable por el retraso y los costos de envío del contenedor en el próximo buque?",
+      "o": [
+        "El capitán, por no verificar la carga.",
+        "El agente marítimo del buque, por no comunicar la orden correctamente.",
+        "El cargador, por no asegurarse de que el contenedor fuera cargado.",
+        "El armador responde, ya que es responsable de los actos de sus agentes (el capitán, el agente), y el contrato de transporte no se cumplió."
+      ],
+      "c": 3,
+      "e": "El contrato de transporte obliga al naviero a recibir y cargar la mercancía. Si por un error de su agente o capitán la carga no se embarca, el naviero incumple el contrato y responde por los daños (costos del envío posterior)."
+    },
+    {
+      "q": "Un buque, en una travesía, sufre un incendio en la sala de máquinas que lo deja sin propulsión. Un remolcador de salvamento acude y lo remolca a puerto seguro. La factura del salvamento es de US$ 1 millón. ¿Quién paga esta factura?",
+      "o": [
+        "La paga el armador, con su seguro de casco.",
+        "Se declara avería gruesa y la pagan todos los intereses (buque, carga, flete) en proporción.",
+        "La pagan los dueños de la carga, porque fueron salvados.",
+        "La paga el seguro P&I."
+      ],
+      "c": 1,
+      "e": "El remolque a puerto seguro después de un incendio que inutiliza el buque es una operación de salvamento que beneficia a toda la aventura marítima (buque y carga). Por lo tanto, es un gasto de avería gruesa y se distribuye entre todos los intereses salvados."
+    },
+    {
+      "q": "Un buque llega a puerto con la carga dañada por agua de mar. La pericia determina que el agua entró por una escotilla mal cerrada. El capitán afirma que la escotilla fue cerrada correctamente antes de zarpar. ¿Quién tiene la razón?",
+      "o": [
+        "El capitán, porque su palabra es ley a bordo.",
+        "El perito, porque hay daños.",
+        "El registro de cierre de escotillas (si existe) y las anotaciones en la bitácora serán pruebas clave. Si no hay registro de inspección, se presumirá que no se cerró bien.",
+        "El cargador, siempre."
+      ],
+      "c": 2,
+      "e": "La evidencia documental es clave. Las bitácoras y los procedimientos de chequeo (checklists) son la mejor defensa. Si no hay constancia escrita de que se verificó el cierre de escotillas, será difícil probar la diligencia. Esto demuestra la importancia del registro escrito a bordo."
+    },
+    {
+      "q": "Un armador, para ahorrar costos, utiliza un lubricante de menor calidad en su motor principal, a sabiendas de que aumenta el riesgo de fallo. El motor falla en alta mar y el buque queda a la deriva, requiriendo salvamento. ¿Puede el armador reclamar al fabricante del lubricante?",
+      "o": [
+        "No, porque él eligió usarlo a sabiendas.",
+        "Sí, si el lubricante no cumplía las especificaciones del fabricante del motor.",
+        "Sí, porque el lubricante causó la falla.",
+        "No, porque el riesgo era conocido."
+      ],
+      "c": 1,
+      "e": "Si el lubricante no cumplía con las especificaciones técnicas requeridas (ej. viscosidad, aditivos), el armador podría tener una acción contra su proveedor por incumplimiento de la calidad ofrecida. Su propia decisión de usarlo puede ser considerada una concurrencia de culpas."
+    },
+    {
+      "q": "Un práctico, durante la maniobra, se da cuenta de que el capitán no entiende bien las instrucciones en español. Decide seguir adelante sin asegurarse de la comprensión. Se produce un error. ¿Es responsable el práctico?",
+      "o": [
+        "No, el capitán debía entender.",
+        "Sí, el práctico tiene el deber de asegurarse de que el capitán comprende el plan de maniobra y las órdenes críticas. Su omisión es negligencia.",
+        "Sí, pero el capitán es más responsable.",
+        "No, si usó el idioma oficial del puerto."
+      ],
+      "c": 1,
+      "e": "La comunicación efectiva es esencial para una maniobra segura. El práctico, como asesor, tiene la responsabilidad de verificar que sus instrucciones son comprendidas. Continuar con la maniobra a pesar de la barrera idiomática sin verificar es una negligencia grave."
+    },
+    {
+      "q": "Un buque, durante el atraque, rompe una defensa del muelle. El daño es menor. El práctico le dice al capitán que 'no se preocupe, son cosas que pasan'. El capitán no reporta el incidente. El buque zarpa. Semanas después, el puerto reclama los daños. ¿Cuál es el principal problema para el armador?",
+      "o": [
+        "El monto del daño.",
+        "La falta de reporte inmediato del incidente, lo que puede considerarse una falta grave y dificulta la investigación de la causa.",
+        "La opinión del práctico.",
+        "El zarpe sin garantía."
+      ],
+      "c": 1,
+      "e": "Todo incidente, por menor que parezca, debe ser reportado. No hacerlo puede acarrear sanciones por ocultamiento y perjudica gravemente la defensa del armador, ya que no hay una investigación contemporánea que pueda establecer las causas. El capitán tiene el deber de protestar."
+    },
+    {
+      "q": "Un cargador de mercancías peligrosas no las declara como tales. Durante el viaje, un pequeño movimiento del buque hace que estos productos reaccionen, causando un incendio que daña todo el buque y las demás cargas. ¿Cuál es el límite de la responsabilidad del cargador?",
+      "o": [
+        "Su responsabilidad es ilimitada por los daños causados por su incumplimiento (falta de declaración).",
+        "Está limitada al valor de su propia carga.",
+        "Está limitada por el Convenio de Londres 1976.",
+        "No responde, porque fue un accidente."
+      ],
+      "c": 0,
+      "e": "El deber de declarar mercancías peligrosas es fundamental. Su incumplimiento genera una responsabilidad civil que, en muchos ordenamientos, es **ilimitada**. El cargador puede tener que responder por todos los daños (al buque, a otras cargas, salvamento, etc.) causados por su negligencia."
+    }
+  ],
+  "summaryFile": "summary.html"
+}
