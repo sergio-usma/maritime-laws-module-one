@@ -2,24 +2,29 @@
   "lectures": [
     {
       "id": 0,
-      "title": "Lectura 1: Fundamentos de ética profesional marítima",
+      "title": "Lectura 1: Introducción al Derecho Marítimo y la culpa náutica",
       "file": "lecture_01.html"
     },
     {
       "id": 1,
-      "title": "Lectura 2: Trípode filosófico – Sócrates, Aristóteles, Kant",
+      "title": "Lectura 2: Limitación de responsabilidad y regímenes especiales en el Derecho Marítimo",
       "file": "lecture_02.html"
     },
     {
       "id": 2,
-      "title": "Lectura 3: Sistema moral, conciencia y decisiones a bordo",
+      "title": "Lectura 3: Interacción dinámica entre culpa náutica, seguros y garantías",
       "file": "lecture_03.html"
+    },
+    {
+      "id": 3,
+      "title": "Lectura 4: Investigación técnico-jurídica de incidentes y valoración de daños",
+      "file": "lecture_04.html"
     }
   ],
 
   "flashcards": [
     {
-      "f": "Derecho Marítimo: definición",
+      "f": "Derecho Marítimo",
       "b": "Rama del derecho privado (mercantil) que estudia y regula las relaciones y situaciones que surgen con ocasión de la navegación por mar."
     },
     {
@@ -39,7 +44,7 @@
       "b": "El armador responde por los daños causados por la nave, incluyendo las culpas del capitán (Art. 1471 C. Co. colombiano)."
     },
     {
-      "f": "Culpa náutica: definición",
+      "f": "Culpa náutica",
       "b": "Error en la navegación, maniobra o gobierno del buque cometido por el capitán, la tripulación o el práctico."
     },
     {
@@ -47,7 +52,7 @@
       "b": "Exonera al transportador de su responsabilidad por los daños causados a la carga que transporta."
     },
     {
-      "f": "Culpa comercial: definición",
+      "f": "Culpa comercial",
       "b": "Negligencia en el cuidado, estiba, manipulación o conservación de la carga. No exonera al transportador."
     },
     {
@@ -67,7 +72,7 @@
       "b": "2 DEG por kilogramo de peso bruto de la mercancía dañada o perdida."
     },
     {
-      "f": "DEG (Derecho Especial de Giro): qué es",
+      "f": "DEG (Derecho Especial de Giro)",
       "b": "Unidad de cuenta del FMI, basada en una cesta de monedas (USD, EUR, CNY, JPY, GBP). Se usa para estandarizar indemnizaciones en convenios internacionales."
     },
     {
@@ -83,7 +88,7 @@
       "b": "Se considera culpa náutica, por lo que exonera al transportador frente a la carga."
     },
     {
-      "f": "Avería gruesa: definición",
+      "f": "Avería gruesa",
       "b": "Sacrificio o gasto extraordinario, voluntario y razonable, incurrido para la salvación común de los intereses en una aventura marítima (buque, carga, flete). Todos contribuyen proporcionalmente."
     },
     {
@@ -91,19 +96,19 @@
       "b": "1. Peligro real y común. 2. Acto voluntario y razonable. 3. Sacrificio o gasto extraordinario. 4. Éxito (salvamento de parte de los bienes). 5. Distribución proporcional."
     },
     {
-      "f": "Riesgo putativo: definición",
+      "f": "Riesgo putativo",
       "b": "Creencia razonable y justificada de la existencia de un peligro inminente, aunque posteriormente se demuestre que no existía realmente. Puede justificar medidas de avería gruesa."
     },
     {
-      "f": "Seguro P&I (Protection and Indemnity): qué cubre",
+      "f": "¿Que cubre un Seguro P&I (Protection and Indemnity)?",
       "b": "Responsabilidad civil del armador frente a terceros: daños a la carga, lesiones a tripulantes, daños a muelles, contaminación, etc."
     },
     {
-      "f": "Seguro de Casco y Maquinaria (Hull & Machinery): qué cubre",
+      "f": "¿Que cubre un seguro de Casco y Maquinaria (Hull & Machinery)?",
       "b": "Daños físicos sufridos por el propio buque (casco, maquinaria, equipos)."
     },
     {
-      "f": "LOU (Letter of Undertaking): qué es",
+      "f": "LOU (Letter of Undertaking)",
       "b": "Carta de Garantía emitida por un Club P&I para responder por la responsabilidad del armador ante un tercero, permitiendo el zarpe del buque al evitar su embargo."
     },
     {
@@ -115,7 +120,7 @@
       "b": "Ocultar o mentir sobre una circunstancia relevante al contratar el seguro, viciando la buena fe (uberrimae fidei). Puede dar lugar a la objeción del pago."
     },
     {
-      "f": "Concurrencia de culpas: qué es",
+      "f": "Concurrencia de culpas",
       "b": "Situación en la que el daño es resultado de la interacción de culpas de dos o más sujetos (ej. transportista y cargador). La indemnización se dosifica proporcionalmente."
     },
     {
@@ -1163,17 +1168,6 @@
       ],
       "c": 1,
       "e": "La válvula de lastre bloqueada es una clara falta de mantenimiento y, por tanto, de navegabilidad. El armador es responsable de garantizar que todos los equipos críticos estén operativos. Poner al buque en riesgo por esta falla es responsabilidad suya."
-    },
-    {
-      "q": "Un armador demanda al constructor naval porque el buque nuevo que le entregó tiene un defecto de diseño en el sistema de achique que provocó una vía de agua y daños. ¿Qué tipo de acción tiene el armador?",
-      "o": [
-        "Una acción por incumplimiento del contrato de construcción y por vicios ocultos.",
-        "Ninguna, porque ya aceptó el buque.",
-        "Una acción contra su seguro de casco.",
-        "Una acción de avería gruesa."
-      ],
-      "c": 0,
-      "e": "El contrato de construcción naval es un contrato de obra. Si el buque tiene defectos de diseño (vicios ocultos), el armador puede reclamar al constructor por incumplimiento contractual, dentro de los plazos de garantía estipulados o legales."
     },
     {
       "q": "Un buque fletado a casco desnudo es embargado por una deuda del fletador (no relacionada con la operación del buque). El propietario del buque (armador registral) reclama su liberación. ¿Tiene derecho?",
